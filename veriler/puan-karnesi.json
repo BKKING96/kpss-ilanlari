@@ -91,12 +91,30 @@
  },
  {
   "yil": "2026",
+  "kurum": "Giriş yap Ana Sayfa İş İlanları Başyayla Belediyesi",
+  "puanTuru": "P3",
+  "min": 75,
+  "ust": 75,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Yükseköğretim Kalite Kurulu",
   "puanTuru": "P3",
   "min": 75,
   "ust": 75,
   "ilan": 1,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Savcılar Kurulu",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
