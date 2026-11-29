@@ -113,8 +113,26 @@
   "puanTuru": "P3",
   "min": 70,
   "ust": 70,
-  "ilan": 1,
+  "ilan": 2,
   "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Savcılar Kurulu",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Savcılar Kurulu",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
  },
  {
   "yil": "2026",
