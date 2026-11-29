@@ -118,6 +118,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Türk-Alman Üniversitesi",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
   "puanTuru": "P93",
   "min": 70,
@@ -146,6 +155,24 @@
  {
   "yil": "2026",
   "kurum": "Bartın Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kütahya Sağlık Bilimleri Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kütahya Sağlık Bilimleri Üniversitesi",
   "puanTuru": "P94",
   "min": 70,
   "ust": 70,
@@ -592,6 +619,24 @@
   "ust": 60,
   "ilan": 1,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ankara Müzik ve Güzel Sanatlar Üniversitesi",
+  "puanTuru": "P93",
+  "min": 55,
+  "ust": 55,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ankara Müzik ve Güzel Sanatlar Üniversitesi",
+  "puanTuru": "P94",
+  "min": 55,
+  "ust": 55,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
