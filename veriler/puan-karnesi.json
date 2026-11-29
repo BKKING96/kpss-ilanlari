@@ -10,6 +10,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Ana Sayfa İş İlanları Bandırma Onyedi Eylül Üniversitesi",
+  "puanTuru": "P94",
+  "min": 94,
+  "ust": 94,
+  "ilan": 1,
+  "ogrenim": "Ortaöğretim"
+ },
+ {
+  "yil": "2026",
   "kurum": "Muğla İli Ula Belediyesi",
   "puanTuru": "P93",
   "min": 93,
@@ -104,6 +113,42 @@
   "puanTuru": "P3",
   "min": 75,
   "ust": 75,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Bartın Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Bartın Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
   "ilan": 1,
   "ogrenim": "Lisans"
  },
@@ -397,6 +442,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Bandırma Onyedi Eylül Üniversitesi",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "İçişleri Bakanlığı",
   "puanTuru": "P94",
   "min": 60,
@@ -536,6 +590,33 @@
   "puanTuru": "P3",
   "min": 60,
   "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kütahya Dumlupınar Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kütahya Dumlupınar Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ana Sayfa İş İlanları Burdur Mehmet Akif Ersoy Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
   "ilan": 1,
   "ogrenim": "Lisans"
  },
