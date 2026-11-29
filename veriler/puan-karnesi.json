@@ -127,6 +127,33 @@
  },
  {
   "yil": "2026",
+  "kurum": "Hakimler ve Savcılar Kurulu",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Hakimler ve Savcılar Kurulu",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Hakimler ve Savcılar Kurulu",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
   "puanTuru": "P93",
   "min": 70,
