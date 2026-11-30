@@ -136,6 +136,33 @@
  },
  {
   "yil": "2026",
+  "kurum": "Kütahya Sağlık Bilimleri Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kütahya Sağlık Bilimleri Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Savcılar Kurulu",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Gelir İdaresi Başkanlığı",
   "puanTuru": "P93",
   "min": 70,
@@ -257,7 +284,7 @@
   "puanTuru": "P3",
   "min": 70,
   "ust": 70,
-  "ilan": 1,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -388,6 +415,33 @@
  },
  {
   "yil": "2026",
+  "kurum": "İstiklal Bilim ve Teknoloji Üniversitesi",
+  "puanTuru": "P93",
+  "min": 65,
+  "ust": 65,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "İstiklal Bilim ve Teknoloji Üniversitesi",
+  "puanTuru": "P94",
+  "min": 65,
+  "ust": 65,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Bandırma Onyedi Eylül Üniversitesi",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "İçişleri Bakanlığı",
   "puanTuru": "P94",
   "min": 60,
@@ -509,6 +563,42 @@
   "puanTuru": "P3",
   "min": 60,
   "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ankara Müzik ve Güzel Sanatlar Üniversitesi",
+  "puanTuru": "P93",
+  "min": 55,
+  "ust": 55,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ankara Müzik ve Güzel Sanatlar Üniversitesi",
+  "puanTuru": "P94",
+  "min": 55,
+  "ust": 55,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ordu Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ordu Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
   "ilan": 1,
   "ogrenim": "Lisans"
  },
