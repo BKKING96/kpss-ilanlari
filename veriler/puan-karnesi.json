@@ -694,6 +694,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Ordu Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Uşak Üniversitesi",
   "puanTuru": "P93",
   "min": 50,
