@@ -100,6 +100,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Türkiye Bilimler Akademisi Başkanlığı",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Türkiye Bilimler Akademisi Başkanlığı",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Türk-Alman Üniversitesi",
   "puanTuru": "P3",
   "min": 70,
@@ -619,6 +637,24 @@
   "ust": 60,
   "ilan": 1,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Bayburt Üniversitesi",
+  "puanTuru": "P93",
+  "min": 55,
+  "ust": 55,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Bayburt Üniversitesi",
+  "puanTuru": "P94",
+  "min": 55,
+  "ust": 55,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
