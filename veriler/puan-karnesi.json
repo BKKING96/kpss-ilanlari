@@ -100,6 +100,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Yalova Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Türkiye Bilimler Akademisi Başkanlığı",
   "puanTuru": "P93",
   "min": 70,
@@ -164,24 +173,6 @@
  {
   "yil": "2026",
   "kurum": "Kütahya Sağlık Bilimleri Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
   "puanTuru": "P94",
   "min": 70,
   "ust": 70,
@@ -505,6 +496,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "puanTuru": "P93",
+  "min": 60,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Bandırma Onyedi Eylül Üniversitesi",
   "puanTuru": "P94",
   "min": 60,
@@ -671,6 +680,15 @@
   "puanTuru": "P94",
   "min": 55,
   "ust": 55,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Çukurova Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
   "ilan": 1,
   "ogrenim": "Ön lisans"
  },
