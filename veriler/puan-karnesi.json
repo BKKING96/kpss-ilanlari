@@ -104,7 +104,7 @@
   "puanTuru": "P93",
   "min": 70,
   "ust": 70,
-  "ilan": 1,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -687,6 +687,24 @@
   "yil": "2026",
   "kurum": "Çukurova Üniversitesi",
   "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Yalova Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Çukurova Üniversitesi",
+  "puanTuru": "P94",
   "min": 50,
   "ust": 50,
   "ilan": 1,
