@@ -100,6 +100,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Asarcık Belediye Başkanlığı",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ana Sayfa İş İlanları Bandırma Onyedi Eylül Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Yalova Üniversitesi",
   "puanTuru": "P93",
   "min": 70,
@@ -662,6 +680,15 @@
   "puanTuru": "P3",
   "min": 60,
   "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Doğanyol Belediye Başkanlığı",
+  "puanTuru": "P3",
+  "min": 55,
+  "ust": 55,
   "ilan": 1,
   "ogrenim": "Lisans"
  },
