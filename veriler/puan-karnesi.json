@@ -118,6 +118,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Gelir İdaresi Başkanlığı",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 5,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Türkiye Bilimler Akademisi Başkanlığı",
   "puanTuru": "P93",
   "min": 70,
@@ -232,15 +241,6 @@
   "ust": 70,
   "ilan": 1,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Gelir İdaresi Başkanlığı",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 4,
-  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
