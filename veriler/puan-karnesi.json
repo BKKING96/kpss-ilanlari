@@ -478,6 +478,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "İzmir Büyükşehir Belediyesi",
+  "puanTuru": "P3",
+  "min": 65,
+  "ust": 65,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "İstiklal Bilim ve Teknoloji Üniversitesi",
   "puanTuru": "P93",
   "min": 65,
