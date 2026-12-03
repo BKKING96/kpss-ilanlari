@@ -802,6 +802,33 @@
  },
  {
   "yil": "2026",
+  "kurum": "Parklar Genel Müdürlüğü",
+  "puanTuru": "P3",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Parklar Genel Müdürlüğü",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Parklar Genel Müdürlüğü",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
   "puanTuru": "P93",
   "min": 50,
