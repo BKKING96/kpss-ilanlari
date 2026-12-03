@@ -577,38 +577,11 @@
  },
  {
   "yil": "2026",
-  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
-  "puanTuru": "P93",
-  "min": 60,
-  "ust": 70,
-  "ilan": 2,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
-  "puanTuru": "P94",
-  "min": 60,
-  "ust": 70,
-  "ilan": 2,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
   "kurum": "İçişleri Bakanlığı",
   "puanTuru": "P3",
   "min": 60,
   "ust": 70,
-  "ilan": 5,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "İçişleri Bakanlığı",
-  "puanTuru": "P94",
-  "min": 60,
-  "ust": 60,
-  "ilan": 2,
+  "ilan": 6,
   "ogrenim": "Lisans"
  },
  {
@@ -617,7 +590,34 @@
   "puanTuru": "P93",
   "min": 60,
   "ust": 60,
-  "ilan": 1,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "puanTuru": "P93",
+  "min": 60,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "İçişleri Bakanlığı",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 60,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
