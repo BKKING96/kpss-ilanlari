@@ -739,6 +739,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Balıkesir Üniversitesi",
+  "puanTuru": "P93",
+  "min": 55,
+  "ust": 55,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Balıkesir Üniversitesi",
+  "puanTuru": "P94",
+  "min": 55,
+  "ust": 55,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Doğanyol Belediye Başkanlığı",
   "puanTuru": "P3",
   "min": 55,
