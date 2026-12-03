@@ -118,6 +118,33 @@
  },
  {
   "yil": "2026",
+  "kurum": "Adli Tıp Kurumu",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Adli Tıp Kurumu",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Adli Tıp Kurumu",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Yalova Üniversitesi",
   "puanTuru": "P93",
   "min": 70,
@@ -457,33 +484,6 @@
   "ust": 70,
   "ilan": 1,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Adli Tıp Kurumu",
-  "puanTuru": "P3",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Belirtilmemiş"
- },
- {
-  "yil": "2026",
-  "kurum": "Adli Tıp Kurumu",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Belirtilmemiş"
- },
- {
-  "yil": "2026",
-  "kurum": "Adli Tıp Kurumu",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Belirtilmemiş"
  },
  {
   "yil": "2026",
