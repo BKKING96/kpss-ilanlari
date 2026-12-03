@@ -541,6 +541,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Gerede Belediye Başkanlığı",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Ortaöğretim"
+ },
+ {
+  "yil": "2026",
   "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
   "puanTuru": "P93",
   "min": 60,
