@@ -146,7 +146,7 @@
  {
   "yil": "2026",
   "kurum": "Ana Sayfa İş İlanları Ankara Hacı Bayram Veli Üniversitesi",
-  "puanTuru": "P3",
+  "puanTuru": "P93",
   "min": 70,
   "ust": 70,
   "ilan": 1,
@@ -284,7 +284,7 @@
   "puanTuru": "P93",
   "min": 70,
   "ust": 70,
-  "ilan": 1,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -293,7 +293,7 @@
   "puanTuru": "P94",
   "min": 70,
   "ust": 70,
-  "ilan": 1,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -327,15 +327,6 @@
   "yil": "2026",
   "kurum": "Dışişleri Bakanlığı",
   "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Dışişleri Bakanlığı",
-  "puanTuru": "P93",
   "min": 70,
   "ust": 70,
   "ilan": 1,
@@ -581,7 +572,7 @@
   "puanTuru": "P94",
   "min": 60,
   "ust": 60,
-  "ilan": 2,
+  "ilan": 3,
   "ogrenim": "Lisans"
  },
  {
@@ -590,7 +581,7 @@
   "puanTuru": "P93",
   "min": 60,
   "ust": 60,
-  "ilan": 1,
+  "ilan": 3,
   "ogrenim": "Lisans"
  },
  {
@@ -677,6 +668,15 @@
  {
   "yil": "2026",
   "kurum": "Karatay Belediyesi",
+  "puanTuru": "P93",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Jandarma Genel Komutanlığı",
   "puanTuru": "P93",
   "min": 60,
   "ust": 60,
