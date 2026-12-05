@@ -1,15 +1,15 @@
 {
- "guncelleme": "2026-12-05T13:20:20.088Z",
- "guncellemeYazi": "05.12.2026 16:20:20",
- "toplam": 873,
- "acik": 411,
+ "guncelleme": "2026-12-05T13:22:39.102Z",
+ "guncellemeYazi": "05.12.2026 16:22:39",
+ "toplam": 863,
+ "acik": 410,
  "ortaogretim": 129,
  "onlisans": 166,
- "kadro": 138923,
- "kpssli": 207,
- "kpssDisi": 666,
+ "kadro": 125635,
+ "kpssli": 206,
+ "kpssDisi": 657,
  "turSayilari": {
-  "P3": 83,
+  "P3": 82,
   "P93": 113,
   "P94": 110
  },
