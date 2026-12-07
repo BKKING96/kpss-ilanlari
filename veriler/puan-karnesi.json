@@ -100,6 +100,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Tarım ve Orman Bakanlığı",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Zeytinburnu Belediyesi",
   "puanTuru": "P93",
   "min": 70,
@@ -717,15 +726,6 @@
   "min": 60,
   "ust": 60,
   "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Tarım ve Orman Bakanlığı",
-  "puanTuru": "P3",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
