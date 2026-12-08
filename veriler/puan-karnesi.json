@@ -1,6 +1,15 @@
 [
  {
   "yil": "2026",
+  "kurum": "Kültür ve Turizm Bakanlığı",
+  "puanTuru": "P93",
+  "min": 100,
+  "ust": 100,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Giriş yap Ana Sayfa İş İlanları Ondokuz Mayıs Üniversitesi",
   "puanTuru": "P94",
   "min": 100,
@@ -209,7 +218,7 @@
  {
   "yil": "2026",
   "kurum": "Ana Sayfa İş İlanları Ankara Hacı Bayram Veli Üniversitesi",
-  "puanTuru": "P3",
+  "puanTuru": "P93",
   "min": 70,
   "ust": 70,
   "ilan": 1,
@@ -347,7 +356,7 @@
   "puanTuru": "P93",
   "min": 70,
   "ust": 70,
-  "ilan": 1,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -356,7 +365,7 @@
   "puanTuru": "P94",
   "min": 70,
   "ust": 70,
-  "ilan": 1,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -381,15 +390,6 @@
   "yil": "2026",
   "kurum": "Dışişleri Bakanlığı",
   "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Dışişleri Bakanlığı",
-  "puanTuru": "P93",
   "min": 70,
   "ust": 70,
   "ilan": 1,
@@ -644,7 +644,7 @@
   "puanTuru": "P93",
   "min": 60,
   "ust": 60,
-  "ilan": 1,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -689,7 +689,7 @@
   "puanTuru": "P93",
   "min": 60,
   "ust": 60,
-  "ilan": 2,
+  "ilan": 4,
   "ogrenim": "Lisans"
  },
  {
@@ -716,7 +716,7 @@
   "puanTuru": "P94",
   "min": 60,
   "ust": 60,
-  "ilan": 2,
+  "ilan": 3,
   "ogrenim": "Lisans"
  },
  {
