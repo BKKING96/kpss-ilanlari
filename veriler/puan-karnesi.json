@@ -5,7 +5,7 @@
   "puanTuru": "P93",
   "min": 100,
   "ust": 100,
-  "ilan": 1,
+  "ilan": 2,
   "ogrenim": "Ön lisans"
  },
  {
@@ -632,6 +632,15 @@
  {
   "yil": "2026",
   "kurum": "Sivas Bilim ve Teknoloji Üniversitesi",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kültür ve Turizm Bakanlığı",
   "puanTuru": "P94",
   "min": 60,
   "ust": 60,
