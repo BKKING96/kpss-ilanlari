@@ -622,6 +622,33 @@
  },
  {
   "yil": "2026",
+  "kurum": "Munzur Üniversitesi",
+  "puanTuru": "P3",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Munzur Üniversitesi",
+  "puanTuru": "P93",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Munzur Üniversitesi",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Sivas Bilim ve Teknoloji Üniversitesi",
   "puanTuru": "P94",
   "min": 60,
