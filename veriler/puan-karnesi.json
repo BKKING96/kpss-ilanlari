@@ -136,6 +136,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Gelir İdaresi Başkanlığı",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 5,
+  "ogrenim": "Ortaöğretim"
+ },
+ {
+  "yil": "2026",
   "kurum": "Tarım ve Orman Bakanlığı",
   "puanTuru": "P3",
   "min": 70,
@@ -160,15 +169,6 @@
   "ust": 70,
   "ilan": 1,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Gelir İdaresi Başkanlığı",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 4,
-  "ogrenim": "Ortaöğretim"
  },
  {
   "yil": "2026",
