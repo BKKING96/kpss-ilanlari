@@ -19,6 +19,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Bandırma Onyedi Eylül Üniversitesi",
+  "puanTuru": "P94",
+  "min": 94,
+  "ust": 94,
+  "ilan": 2,
+  "ogrenim": "Ortaöğretim"
+ },
+ {
+  "yil": "2026",
   "kurum": "Muğla İli Ula Belediyesi",
   "puanTuru": "P93",
   "min": 93,
@@ -763,15 +772,6 @@
   "ust": 60,
   "ilan": 2,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Bandırma Onyedi Eylül Üniversitesi",
-  "puanTuru": "P94",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
