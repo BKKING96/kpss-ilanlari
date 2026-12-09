@@ -955,6 +955,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Eğitim Bakanlığı",
+  "puanTuru": "P3",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ortaöğretim"
+ },
+ {
+  "yil": "2026",
   "kurum": "Bursa Teknik Üniversitesi",
   "puanTuru": "P93",
   "min": 50,
