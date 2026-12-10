@@ -95,7 +95,7 @@
   "puanTuru": "P3",
   "min": 80,
   "ust": 80,
-  "ilan": 2,
+  "ilan": 3,
   "ogrenim": "Lisans"
  },
  {
@@ -1006,6 +1006,33 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Tarım Bakanlığı",
+  "puanTuru": "P3",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Tarım Bakanlığı",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Tarım Bakanlığı",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
  },
  {
   "yil": "2026",
