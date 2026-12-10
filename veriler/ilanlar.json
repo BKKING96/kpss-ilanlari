@@ -47,7 +47,7 @@
   ],
   "kpssTuruBiliniyor": true,
   "kalanGun": 14,
-  "arama": "çanakkale onsekiz mart üniversitesi 2 sözleşmeli personel alacak çanakkale onsekiz mart üniversitesi sözleşmeli personel personel memur sözleşmeli personel personel çanakkale 4/b sözleşmeli personel sözleşmeli personel (4/b) üniversite p3 lisans kpssli"
+  "arama": "çanakkale onsekiz mart üniversitesi 2 sözleşmeli personel alacak çanakkale onsekiz mart üniversitesi sözleşmeli personel personel memur sözleşmeli personel personel çanakkale 4/b sözleşmeli personel sözleşmeli personel (4/b) üniversite p3 lisans p3 kpssli"
  },
  {
   "id": "87208",
@@ -143,7 +143,182 @@
   ],
   "kpssTuruBiliniyor": true,
   "kalanGun": 14,
-  "arama": "marmara üniversitesi 3 sözleşmeli personel alacak marmara üniversitesi sözleşmeli personel personel sözleşmeli personel memur ebe şoför 4/b sözleşmeli personel sağlık personeli üniversite lisans ortaöğretim kpssli"
+  "arama": "marmara üniversitesi 3 sözleşmeli personel alacak marmara üniversitesi sözleşmeli personel personel sözleşmeli personel memur ebe şoför 4/b sözleşmeli personel sağlık personeli üniversite lisans ortaöğretim p94 kpssli"
+ },
+ {
+  "id": "87210",
+  "url": "https://ilan.memurlar.net/ilan/87210/bogazici-universitesi-ogretim-uyesi-alim-ilani.html",
+  "baslik": "Boğaziçi Üniversitesi Öğretim Üyesi Alım İlanı",
+  "tarih": "2026-12-11",
+  "kategori": "Akademik Kadro (Devlet)",
+  "kategoriSlug": "akademik-ilanlar-devlet",
+  "yayinda": true,
+  "detayVar": true,
+  "eklendi": "2026-12-11",
+  "sonBasvuru": "2026-12-25",
+  "baslangic": null,
+  "puanTurleri": [],
+  "minPuan": null,
+  "kpssSartli": false,
+  "ogrenim": [
+   "Lisansüstü"
+  ],
+  "kontenjan": null,
+  "iller": [],
+  "kurum": "Boğaziçi Üniversitesi",
+  "unvanlar": [
+   "Memur",
+   "Personel"
+  ],
+  "yontem": null,
+  "kaynak": "Resmî Gazete",
+  "ozet": "Boğaziçi Üniversitesi Öğretim Üyesi Alım İlanı. Son başvuru tarihi 25 Aralık 2026",
+  "govdeMetni": "Boğaziçi Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemiz Fakültelerinde açık bulunan Doçent ve Doktor Öğretim Üyesi kadrolarına 2547 sayılı Yükseköğretim Kanunu'nun ilgili maddeleri, 657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri ile Boğaziçi Üniversitesi Öğretim Üyeliğine Atanma ve Yükseltilme Esasları uyarınca Doçent (devamlı statüde) ve Doktor Öğretim Üyeleri alınacaktır. * Doçent kadrosuna başvuracak adayların; ilana başvuru dilekçelerini, özgeçmişlerini, Üniversitelerarası Kurul Başkanlığı'ndan alınmış doçentlik belgesini, lisansüstü tezlerini, bilimsel yayınlarını, kongre ve konferans tebliğlerini, bunlara yapılan atıfların listesini, yönetimlerinde devam eden ve tamamlanan doktora ve yüksek lisans tez çalışmalarının listesini, verdiği derslerin listesini, yürüttüğü projelerin listesini ve araştırma faaliyetlerinin kurumsallaştırılmasına katkıları, araştırma ve eğitim faaliyetlerine üniversite dışından sağladıkları kaynaklar ve üstlendikleri idari görevler ile ilgili bilgileri kapsayan belgeleri içeren 1 adet USB ile ilanın yayım tarihinden itibaren 15 gün içinde Personel Daire Başkanlığı'na, * Doktor Öğretim Üyesi kadrosuna başvuracak adayların ise; ilana başvuru dilekçelerini, özgeçmişlerini, lisansüstü tezlerini, bilimsel çalışma ve yayınlarını, kongre ve konferans tebliğlerini, bunlara yapılan atıfların listesini, verdiği derslerin listesini, varsa yönetmiş oldukları yüksek lisans ve doktora tez çalışmalarının listesini kapsayan belgeleri içeren 1 adet USB ile ilanın yayım tarihinden itibaren l5 gün içinde ilgili Fakülte Dekanlığına başvurmaları duyurulur. İlana başvuracak adayların, https://bogazici.edu.tr/tr/announcements adresindeki \"Öğretim Üyesi Alım İlanı\" başlıklı duyuruda bulunan formları da doldurarak ilgili birime ıslak imzalı dilekçe ve kimlik kartı fotokopisi ile teslim etmesi gerekmektedir. Üniversitemiz öğretim üyesi kadrolarına yapılacak ilk başvurularda yabancı dil koşuluna ilişkin olarak, \"Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik\"in 8. m",
+  "kadro": "Memur / Büro Personeli",
+  "kadroSlug": "memur",
+  "kurumTuru": "Üniversite",
+  "kurumTuruSlug": "universite",
+  "aciliyet": null,
+  "durum": "acik",
+  "puanSinifi": "kpss-disi",
+  "puanTurleriUC": [],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 14,
+  "arama": "boğaziçi üniversitesi öğretim üyesi alım ilanı boğaziçi üniversitesi memur personel akademik kadro (devlet) memur / büro personeli üniversite lisansüstü kpss dışı kpss'siz"
+ },
+ {
+  "id": "87211",
+  "url": "https://ilan.memurlar.net/ilan/87211/turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak.html",
+  "baslik": "Türk İşbirliği ve Koordinasyon Ajansı 20 sözleşmeli personel alacak",
+  "tarih": "2026-12-11",
+  "kategori": "4/B Sözleşmeli Personel",
+  "kategoriSlug": "4b-ilanlari",
+  "yayinda": true,
+  "detayVar": true,
+  "eklendi": "2026-12-11",
+  "sonBasvuru": "2026-12-25",
+  "baslangic": null,
+  "puanTurleri": [],
+  "minPuan": null,
+  "kpssSartli": true,
+  "ogrenim": [
+   "Lisans"
+  ],
+  "kontenjan": 20,
+  "iller": [
+   "Ankara"
+  ],
+  "kurum": "Türk İşbirliği ve Koordinasyon Ajansı",
+  "unvanlar": [
+   "Sözleşmeli personel",
+   "UZMAN",
+   "Memur",
+   "Sözleşmeli Personel",
+   "Uzman",
+   "Personel"
+  ],
+  "yontem": "e-Devlet / Kariyer Kapısı",
+  "kaynak": "Resmî Gazete",
+  "ozet": "Türk İşbirliği ve Koordinasyon Ajansı 20 sözleşmeli personel alacak. Son başvuru tarihi 25 Aralık 2026",
+  "govdeMetni": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığından (TİKA): SÖZLEŞMELİ ALAN UZMANI ALIM İLANI Türk İşbirliği ve Koordinasyon Ajansı Başkanlığında istihdam edilmek üzere, 657 sayılı Devlet Memurları Kanununun 4 üncü maddesinin (B) fıkrası ile 6/6/1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların ek 2 nci maddesine 9938 sayılı Cumhurbaşkanı Kararıyla eklenen hüküm ve Esasların eki 4 sayılı Cetvel uyarınca yazılı ve sözlü sınavla 20 sözleşmeli alan uzmanı alınacaktır. Kamu Personel Seçme Sınavı (KPSS) puanı aranmayacaktır. A) BAŞVURU ŞARTLARI 1. Türkiye Cumhuriyeti vatandaşı olmak veya Mavi Kart sahiplerine tanınan haklardan yararlanmak. 2. 657 sayılı Kanunun 48 inci maddesinin birinci fıkrasının (A) bendinin (4), (5), (6) ve (7) numaralı alt bentlerinde yer alan şartlan taşımak. Askerlik şartı, Mavi Kart kapsamında başvuran adaylar için aranmaz. 3. Son ön başvuru tarihi itibarıyla 18 yaşını doldurmuş olmak. 4. Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak. 5. Son ön başvuru tarihi itibarıyla başvurulan pozisyon grubu için belirtilen en az dört yıllık lisans öğrenimi, mesleki tecrübe ve yabancı dil şartlarını taşımak. Yurt dışındaki yükseköğretim kuramlarının ilgili programlarından mezun olanlardan denklik şartını sağlayanlar da başvurabilir. 6. 657 sayılı Kanunun 4 üncü maddesinin (B) fıkrası ve Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların ek 1 inci maddesi uyarınca yeniden istihdama engel bir durumu bulunmamak. Bir yıllık bekleme süresi, hizmet sözleşmesine aykırılık nedeniyle sözleşmesi kurumunca feshedilenler ile sözleşme dönemi içinde sözleşmesini tek taraflı feshedenler için fesih tarihinden, sözleşmesini yenilemeyenler için sözleşmenin bitiminden itibaren hesaplanır. Esasların ek 1 inci maddesinde düzenlenen istisnalar saklıdır. 7. Görevin gerektirdiği yurt içi ve yurt dışı saha çalışmalarına ve seyahatlere katılabilmek. Pozisyon grupları ve özel şartlar Alan Uzmanı 1 (10 kişi) Mezuniyet Hukuk, İktisadi ve tdan Bilimler, Siyasal Bilgiler, İktisat veya İşletme fakültelerinden birinin lisans programından mezun olmak. Fakülte adına b",
+  "kadro": "Sözleşmeli Personel (4/B)",
+  "kadroSlug": "sozlesmeli",
+  "kurumTuru": "Bakanlık / Genel Müdürlük",
+  "kurumTuruSlug": "bakanlik",
+  "aciliyet": null,
+  "durum": "acik",
+  "puanSinifi": "kpssli",
+  "puanTurleriUC": [
+   "P3"
+  ],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 14,
+  "arama": "türk işbirliği ve koordinasyon ajansı 20 sözleşmeli personel alacak türk işbirliği ve koordinasyon ajansı sözleşmeli personel uzman memur sözleşmeli personel uzman personel ankara 4/b sözleşmeli personel sözleşmeli personel (4/b) bakanlık / genel müdürlük lisans kpssli"
+ },
+ {
+  "id": "87212",
+  "url": "https://ilan.memurlar.net/ilan/87212/mudanya-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+  "baslik": "Mudanya Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+  "tarih": "2026-12-11",
+  "kategori": "Akademik Kadro (Vakıf)",
+  "kategoriSlug": "akademik-ilanlar-vakif",
+  "yayinda": true,
+  "detayVar": true,
+  "eklendi": "2026-12-11",
+  "sonBasvuru": "2026-12-25",
+  "baslangic": null,
+  "puanTurleri": [],
+  "minPuan": null,
+  "kpssSartli": false,
+  "ogrenim": [
+   "Lisansüstü"
+  ],
+  "kontenjan": null,
+  "iller": [
+   "Bursa"
+  ],
+  "kurum": "Mudanya Üniversitesi",
+  "unvanlar": [
+   "Araştırma Görevlisi"
+  ],
+  "yontem": "e-Devlet / Kariyer Kapısı",
+  "kaynak": "Resmî Gazete",
+  "ozet": "Mudanya Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı. Son başvuru tarihi 25 Aralık 2026",
+  "govdeMetni": "Mudanya Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ VE ÖĞRETİM ELEMANI ALIM İLANI Üniversitemize 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri, \"Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği\", \"Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik\"in ilgili maddelerine ve özlük hakları yönünden 4857 sayılı İş Kanunu hükümlerine göre Öğretim Üyeleri ve Öğretim Elemanları alınacaktır. Başvurular, ilanın yayımlandığı tarihi izleyen 15 gün içinde ilanda belirtilen adrese şahsen veya posta ile yapılır. Başvuru için gerekli bilgi ve belgeler http://www.mudanya.edu.tr adresinde yer almaktadır. BAŞVURU BELGELERİ Profesör / Doçent / Doktor Öğretim Üyesi Kadroları İçin . Başvuru dilekçesi (https://mudanya.edu.tr/img/duyuru/Basvuru_Dilekcesi.pdf; ıslak imzalı) . 6698 sayılı KVKK Metni (https://mudanya.edu.tr/img/duyuru/KVKK_Metni.pdf; ıslak imzalı) . Özgeçmiş (e-posta ve iletişim bilgileri eklenmiş YÖK Formatında) . Yayın listesi (Profesör kadrosuna başvuran adaylar başlıca eserlerini ayrıca belirtmelidir) . 2 adet vesikalık fotoğraf . İkametgah belgesi . Nüfus kayıt belgesi (e-Devlet üzerinden alınmış barkodlu) . Adli sicil belgesi (arşiv ve sicil kaydı içerikli, e-Devlet üzerinden alınmış barkodlu) . Noter onaylı diploma fotokopileri (lisans, yüksek lisans, doktora, doçentlik; e-Devlet üzerinden alınmış barkodlu belgelerde kabul edilir) . Yurt dışından alınan belgeler için YÖK/ÜAK denklik belgesi, . Akademik unvana atanma yazıları (varsa atama yazısı) . Yabancı dil (İngilizce) yeterliliğine ilişkin belge . Bilimsel çalışma, yayın ve diplomaları kapsayan dijital dosya (USB kopyalara bilimsel çalışmalar ile birlikte mutlaka YÖK formatlı özgeçmiş eklenmelidir) . Profesör kadrosu için 6 adet ad-soyad etiketli USB kopya . Doçent ve Doktor kadroları için 4 adet ad-soyad etiketli USB kopya Araştırma Görevlisi/Öğretim Görevlisi Kadroları İçin . Başvuru dilekçesi (https://mudanya.edu.tr/img/duyuru/Basvuru_Dilekcesi.pdf; ıslak imzalı) . 6698 sayılı KVKK Metni (https://mudanya.edu.tr/img/duyuru/KVKK_Metni.pdf; ıslak imzalı) . Özgeçmiş (e-posta ve iletişim bilgi",
+  "kadro": "Akademik & Öğretmen",
+  "kadroSlug": "akademik",
+  "kurumTuru": "Üniversite",
+  "kurumTuruSlug": "universite",
+  "aciliyet": null,
+  "durum": "acik",
+  "puanSinifi": "kpss-disi",
+  "puanTurleriUC": [],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 14,
+  "arama": "mudanya üniversitesi öğretim üyesi ve elemanı alım ilanı mudanya üniversitesi araştırma görevlisi bursa akademik kadro (vakıf) akademik & öğretmen üniversite lisansüstü kpss dışı kpss'siz"
+ },
+ {
+  "id": "87213",
+  "url": "https://ilan.memurlar.net/ilan/87213/antalya-belek-universitesi-ogretim-uyesi-alim-ilani.html",
+  "baslik": "Antalya Belek Üniversitesi Öğretim Üyesi Alım İlanı",
+  "tarih": "2026-12-11",
+  "kategori": "Akademik Kadro (Vakıf)",
+  "kategoriSlug": "akademik-ilanlar-vakif",
+  "yayinda": true,
+  "detayVar": true,
+  "eklendi": "2026-12-11",
+  "sonBasvuru": "2026-12-25",
+  "baslangic": null,
+  "puanTurleri": [],
+  "minPuan": null,
+  "kpssSartli": false,
+  "ogrenim": [
+   "Belirtilmemiş"
+  ],
+  "kontenjan": null,
+  "iller": [
+   "Antalya"
+  ],
+  "kurum": "Antalya Belek Üniversitesi",
+  "unvanlar": [
+   "Personel",
+   "Memur"
+  ],
+  "yontem": "Posta ile",
+  "kaynak": "Resmî Gazete",
+  "ozet": "Antalya Belek Üniversitesi Öğretim Üyesi Alım İlanı. Son başvuru tarihi 25 Aralık 2026",
+  "govdeMetni": "Antalya Belek Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Öğretim Üyesi (profesör, doçent, doktor öğretim üyesi) olarak personel alım ilanı; Üniversitemizin aşağıda Tablo1'de belirtilen birimlerine 657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinde belirtilen genel şartları taşıyan, 2547 sayılı Yükseköğretim Kanunu ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Antalya Belek Üniversitesi Akademik Yükseltme ve Atama Yönergesi'nde belirtilen asgari niteliklere sahip, tam zamanlı öğretim üyesi alınacaktır. Profesör kadrosuna müracaat edeceklerin; dilekçeleri ekinde özgeçmiş, noterden tasdikli doçentlik belgesi, yayın listesi ve bilimsel çalışma ve yayınları kapsayan 1 takım dosya ve 6 flaş bellek ile Rektörlüğe, ÖZEL ŞARTLAR . Her aday başvuru şartlarını sağladığı sadece bir bölüm/programa başvuru yapabilir. . İdarenin uygun görmesi halinde ilanın her aşamasında ilan iptal edilebilir. . Posta ile yapılacak başvuruların son başvuru tarihine kadar başvuru yapılacak ilgili birimin dekanlığına/müdürlüğüne ulaşması gerekmektedir. Postadaki gecikmeler ve ilanda belirtilen süreler içinde yapılmayan başvurular ve eksik belgeli başvurular dikkate alınmayacaktır. . İstenilen belgelerde gerçeğe aykırı beyanda bulunduğu tespit edilenlerin atamaları yapılmayacaktır. Bunların atamaları yapılmış olsa dahi iptal edilecek ve hiçbir hak talep edemeyeceklerdir. . Tüm adayların 657 sayılı Kanun'un 48.maddesindeki şartları taşıması gerekir. . Müracaat edilen programın açılmasına YÖK izin vermez ise adaylar sınavı kazanmış olsalar dahi atamaları yapılmayacaktır. . Başvuru evrakları ve yayın dosyaları geri iade edilmeyecektir.",
+  "kadro": "Memur / Büro Personeli",
+  "kadroSlug": "memur",
+  "kurumTuru": "Üniversite",
+  "kurumTuruSlug": "universite",
+  "aciliyet": null,
+  "durum": "acik",
+  "puanSinifi": "kpss-disi",
+  "puanTurleriUC": [],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 14,
+  "arama": "antalya belek üniversitesi öğretim üyesi alım ilanı antalya belek üniversitesi personel memur antalya akademik kadro (vakıf) memur / büro personeli üniversite belirtilmemiş kpss dışı kpss'siz"
  },
  {
   "id": "kr-h5324b",
@@ -179,7 +354,7 @@
   "kpssSartli": true,
   "yontem": "e-Devlet / Kariyer Kapısı",
   "kaynak": "Memur Alım İlanları",
-  "ozet": "TİKA 20 Sözleşmeli Alan Uzmanı Alımı 2026 — Güvenlik Öğretmen KPSS Merkezi · son başvuru 2026-12-23. (Derleyen: Memur Alım İlanları)",
+  "ozet": "TİKA 20 Sözleşmeli Alan Uzmanı Alımı 2026. (Derleyen: Memur Alım İlanları — şartlar kaynak sayfada)",
   "govdeMetni": "TİKA 20 Sözleşmeli Alan Uzmanı Alımı 2026 – Son Başvuru 23 Aralık İçeriğe geç memuralım ilanları Tüm İlanlar Son Günler İller Bölümler Taban Puanları Rehber Diğer Başvuru takvimi Mülakat soruları Sözleşmeli personel Akademik personel Sağlık personeli Sürekli işçi İstatistikler Haftanın özeti İlan ara… / Kanala Katıl 📱 Mobil uygulamamızı indir Telegram kanalı WhatsApp kanalı Tüm İlanlar Son Başvurusu Yaklaşanlar Sözleşmeli Personel Kadrolu Memur Akademik Personel Sürekli İşçi Geçici İşçi Uzman / Müfettiş Yardımcısı Sağlık Personeli Polis, Asker, Güvenlik Öğretmen KPSS Merkezi Yerleştirme Başvuru Takvimi Mülakat Soruları ve Kart Çek Taban ve Tavan Puanları KPSS Tercih Robotu İstatistikler İllere Göre İlanlar Bölümlere Göre İlanlar Başvuru Rehberleri Telegram Grupları Haftanın Özeti Kaydettiğim İlanlar Süresi Dolan İlanlar Koyu / açık tema İlan ara Esc Hızlı erişim ⏰ Son günler 📅 Başvuru takvimi 📊 Taban puanları KPSS şartsız Lise mezunu Önlisans Lisans Sağlık Akademik İşçi alımı İllere göre Ana sayfa › Sözleşmeli Personel › Türk İşbirliği ve Koordinasyon Ajansı… Tİ Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı TİKA 20 Sözleşmeli Alan Uzmanı Alımı 2026 Sözleşmeli Personel Lisans KPSS şartı yok Yayım: 11 Aralık 2026 · Kaynak: Kariyer Kapısı · 66 görüntülenme Kadro 20 kişi Son başvuru 23 Aralık 2026 saat 23:59 KPSS KPSS şartı yok Sınav Yazılı + sözlü Kısaca bu ilan Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA), Ankara da görevlendirilmek üzere 20 sözleşmeli Alan Uzmanı alımı yapacaktır. İlanda KPSS puan şartı aranmamakta olup adaylar yazılı ve sözlü sınavla belirlenecektir. Ön başvurular 14-23 Aralık 2026 tarihleri arasında Kariyer Kapısı üzerinden alınacaktır. Toplam 20 adet sözleşmeli Alan Uzmanı pozisyonu için alım yapılacaktır. Kamu Personel Seçme Sınavı (KPSS) puan şartı aranmamaktadır. Adayların pozisyon gruplarına göre geçerli YDS/e-YDS veya dengi yabancı dil puanına sahip olmaları gerekmektedir. Ön başvurular 14-23 Aralık 2026 tarihleri arasında Kariyer Kapısı üzerinden yapılacaktır. Sınav; Ankara da yapılacak yazılı (Test ve Kompozisyon) ve sözlü aşamalardan oluşmaktadır. İçindekiler İlanın Özeti Alınacak Pozisyonlar ve Kontenjanlar Başvuru Şa",
   "kadro": "Sözleşmeli Personel (4/B)",
   "kadroSlug": "sozlesmeli",
@@ -194,7 +369,7 @@
   ],
   "kpssTuruBiliniyor": false,
   "kalanGun": 12,
-  "arama": "tika 20 sözleşmeli alan uzmanı alımı 2026 güvenlik öğretmen kpss merkezi uzman uzman ankara 4/b sözleşmeli personel sözleşmeli personel (4/b) kurumu belirsiz ön lisans ortaöğretim kpssli"
+  "arama": "tika 20 sözleşmeli alan uzmanı alımı 2026 güvenlik öğretmen kpss merkezi uzman uzman ankara 4/b sözleşmeli personel sözleşmeli personel (4/b) kurumu belirsiz ön lisans ortaöğretim p93 p94 kpssli"
  },
  {
   "id": "kr-9t2e3w",
@@ -248,7 +423,7 @@
   ],
   "kpssTuruBiliniyor": true,
   "kalanGun": 0,
-  "arama": "akhisar belediyesi 1 mühendis alımı ilanı 2026 akhisar belediye başkanlığı mühendis manisa mahalli idareler / belediyeler teknik personel belediye / mahalli idare p3 ön lisans ortaöğretim kpssli"
+  "arama": "akhisar belediyesi 1 mühendis alımı ilanı 2026 akhisar belediye başkanlığı mühendis manisa mahalli idareler / belediyeler teknik personel belediye / mahalli idare p3 ön lisans ortaöğretim p3 kpssli"
  },
  {
   "id": "kr-g6zfsv",
@@ -303,7 +478,7 @@
   ],
   "kpssTuruBiliniyor": true,
   "kalanGun": 0,
-  "arama": "eleşkirt belediyesi 1 itfaiye eri alımı 2026 eleşkirt belediye başkanlığı itfaiye eri ağrı mahalli idareler / belediyeler memur / büro personeli belediye / mahalli idare p3 lisans ön lisans ortaöğretim kpssli"
+  "arama": "eleşkirt belediyesi 1 itfaiye eri alımı 2026 eleşkirt belediye başkanlığı itfaiye eri ağrı mahalli idareler / belediyeler memur / büro personeli belediye / mahalli idare p3 lisans ön lisans ortaöğretim p3 kpssli"
  },
  {
   "id": "kr-gxyi1c",
@@ -344,7 +519,7 @@
   "kpssSartli": true,
   "yontem": "e-Devlet / Kariyer Kapısı",
   "kaynak": "Memur Alım İlanları",
-  "ozet": "Yozgat Bozok Üniversitesi 7 Öğretim Üyesi Alımı 2026 — Yozgat Bozok Üniversitesi · son başvuru 2026-12-11. (Derleyen: Memur Alım İlanları)",
+  "ozet": "Yozgat Bozok Üniversitesi 7 Öğretim Üyesi Alımı 2026. (Derleyen: Memur Alım İlanları — şartlar kaynak sayfada)",
   "govdeMetni": "Yozgat Bozok Üniversitesi 7 Öğretim Üyesi Alımı 2026 İçeriğe geç memuralım ilanları Tüm İlanlar Son Günler İller Bölümler Taban Puanları Rehber Diğer Başvuru takvimi Mülakat soruları Sözleşmeli personel Akademik personel Sağlık personeli Sürekli işçi İstatistikler Haftanın özeti İlan ara… / Kanala Katıl 📱 Mobil uygulamamızı indir Telegram kanalı WhatsApp kanalı Tüm İlanlar Son Başvurusu Yaklaşanlar Sözleşmeli Personel Kadrolu Memur Akademik Personel Sürekli İşçi Geçici İşçi Uzman / Müfettiş Yardımcısı Sağlık Personeli Polis, Asker, Güvenlik Öğretmen KPSS Merkezi Yerleştirme Başvuru Takvimi Mülakat Soruları ve Kart Çek Taban ve Tavan Puanları KPSS Tercih Robotu İstatistikler İllere Göre İlanlar Bölümlere Göre İlanlar Başvuru Rehberleri Telegram Grupları Haftanın Özeti Kaydettiğim İlanlar Süresi Dolan İlanlar Koyu / açık tema İlan ara Esc Hızlı erişim ⏰ Son günler 📅 Başvuru takvimi 📊 Taban puanları KPSS şartsız Lise mezunu Önlisans Lisans Sağlık Akademik İşçi alımı İllere göre Ana sayfa › Akademik Personel › Yozgat Bozok Üniversitesi Rektörlüğü YB Yozgat Bozok Üniversitesi Rektörlüğü Yozgat Bozok Üniversitesi 7 Öğretim Üyesi Alımı 2026 Akademik Personel Lisans Yüksek Lisans Doktora Yayım: 23 Kasım 2026 · Kaynak: SBB Kamu İlan · 165 görüntülenme Son gün bugün! Başvurunuzu son dakikaya bırakmayın. Kadro 7 kişi Son başvuru 11 Aralık 2026 KPSS Belirtilmemiş Sınav Belirtilmemiş Kısaca bu ilan Yozgat Bozok Üniversitesi Rektörlüğü; Hukuk, Tıp, Turizm Fakülteleri ile Kenevir Araştırmaları Enstitüsü bünyesine toplam 7 kadro için Profesör, Doçent ve Dr. Öğr. Üyesi alımı gerçekleştirecektir. Başvurular 23 Kasım - 11 Aralık 2026 tarihleri arasında elektronik ortamda yapılacaktır. Toplam 7 Öğretim Üyesi (2 Profesör, 2 Doçent, 3 Dr. Öğr. Üyesi) alınacaktır. Başvurular e-Devlet şifresi ile sadece elektronik ortamda kabul edilmektedir. Şahsen veya posta yoluyla başvuru kabul edilmeyecektir. Adayların yalnız tek bir kadro ilanına başvuru yapma hakkı bulunmaktadır. Son başvuru tarihi 11 Aralık 2026 dır. İçindekiler İlanın Özeti Alınacak Pozisyonlar ve Kontenjanlar Başvuru Şartları Başvuru Nasıl Yapılır? İstenen Belgeler Önemli Tarihler Değerlendirme ve Sonuçlar Yozgat Bozok Üniv",
   "kadro": "Sözleşmeli Personel (4/B)",
   "kadroSlug": "sozlesmeli",
@@ -362,7 +537,370 @@
   ],
   "kpssTuruBiliniyor": false,
   "kalanGun": 0,
-  "arama": "yozgat bozok üniversitesi 7 öğretim üyesi alımı 2026 yozgat bozok üniversitesi memur sözleşmeli personel personel sözleşmeli personel memur yozgat akademik kadro (diğer) sözleşmeli personel (4/b) üniversite lisans ön lisans ortaöğretim lisansüstü kpssli"
+  "arama": "yozgat bozok üniversitesi 7 öğretim üyesi alımı 2026 yozgat bozok üniversitesi memur sözleşmeli personel personel sözleşmeli personel memur yozgat akademik kadro (diğer) sözleşmeli personel (4/b) üniversite lisans ön lisans ortaöğretim lisansüstü p93 p94 kpssli"
+ },
+ {
+  "id": "kr-1lrnihw",
+  "url": "https://www.tarimorman.gov.tr/DHDB",
+  "ozetUrl": "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-3-barista-alimi",
+  "baslik": "Tarım ve Orman Bakanlığı 3 Barista Alımı",
+  "tarih": "2026-12-11",
+  "tarihBilinmiyor": false,
+  "kategori": "Kamu İş İlanları",
+  "kategoriSlug": "kamu-is-ilanlari",
+  "kaynakSlug": "kamu-is-ilanlari",
+  "kurum": "Tarım ve Orman Bakanlığı",
+  "sonBasvuru": "2026-12-15",
+  "baslangic": "2026-12-11",
+  "kontenjan": 3,
+  "puanTurleri": [],
+  "minPuan": null,
+  "ogrenim": [
+   "Ortaöğretim"
+  ],
+  "yayinda": true,
+  "detayVar": true,
+  "detayIstenen": true,
+  "eklendi": "2026-12-11",
+  "iller": [
+   "Ankara"
+  ],
+  "unvanlar": [
+   "Memur",
+   "ebe"
+  ],
+  "kpssSartli": true,
+  "yontem": "e-Devlet / Kariyer Kapısı",
+  "kaynak": "Kamu İş İlanları",
+  "ozet": "Tarım ve Orman Bakanlığı 3 Barista Alımı — Tarım ve Orman Bakanlığı · son başvuru 2026-12-15. (Derleyen: Kamu İş İlanları)",
+  "govdeMetni": "Tarım ve Orman Bakanlığı 3 Barista Alımı 2026 | MemurJet MemurJet ana sayfa Memur Alımı 2026 İş İlanları Maaşlar KPSS Forum Yeni Uygulamayı indir Pro &#x27;ya geç Giriş yap Ana Sayfa İş İlanları Tarım ve Orman Bakanlığı Tarım ve Orman Bakanlığı Sürekli işçi · Noter kurası + Sözlü sınav + Uygulamalı sınav Tarım ve Orman Bakanlığı 3 Barista Alımı Çalışma yeri Ankara Çankaya; yalnızca ilanda sayılan Ankara ilçelerinde ikamet edenler başvurabilir. Başvuru İŞKUR üzerinden, 1 yıl barista deneyimi ve Barista Sertifikası aranır. Kahve ve Kakao Hazırlayıcısı (Barista) Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık Başvuru sayfasına git Başvuru tarihleri 11–15 Aralık Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık 15 Aralık 2026 Başvuru sayfasına git Kadro 3 kişi Çalışma yeri Ankara İstihdam Sürekli işçi Resmi belgeyi gör PRO Kurumun asıl ilan metni PDF · 5 sayfa Uygulamada açılır Pozisyonlar ve kadrolar Aranan bölüm her pozisyonun altında yazılı. 1 pozisyon · 3 kadro Ünvan İl Kadro Öğrenim Kahve ve Kakao Hazırlayıcısı (Barista) Kahve ve Kakao Hazırlayıcısı (Barista), en az 1 yıl deneyim; Barista Sertifikası ve Hijyen Belgesi Birim: Kafeteryası · İŞKUR İş İlan No: 00009930701 Ortaöğretim Ankara Ankara 3 kadro Ortaöğretim Yeni ilanları ilk sen gör İlgilendiğin kadrolar için anlık bildirim al. Uygulamayı indir Bu ilan hakkında soru sor Başvuru, mülakat ya da kurum hakkında, daha önce bu yoldan geçenlere forumda sor. Forumda sor Başvuru şartları Şartları okurken nelere dikkat etmeli? Tüm adaylar için ✓ Öğrenim: Lise · Ortaöğretim veya dengi ✓ Deneyim: 1 yıl · Kahve ve kakao hazırlayıcı (Barista) olarak en az 1 yıl mesleki deneyim ✓ Türk vatandaşı olmak ✓ 18-45 yaş aralığında olmak (11.12.1981 - 15.12.2008 doğumlular) ✓ Affa uğramış olsa bile devletin güvenliğine karşı suçlar, anayasal düzene ve işleyişine karşı suçlar, millî savunmaya karşı suçlar, devlet sırlarına karşı suçlar, casusluk, cinsel saldırı, çocuğun cinsel istismarı, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçl",
+  "kadro": "Sağlık Personeli",
+  "kadroSlug": "saglik",
+  "kurumTuru": "Kurumu belirsiz",
+  "kurumTuruSlug": "belirsiz",
+  "aciliyet": {
+   "seviye": "hafta",
+   "yazi": "4 gün kaldı"
+  },
+  "durum": "acik",
+  "puanSinifi": "kpssli",
+  "puanTurleriUC": [
+   "P94"
+  ],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 4,
+  "arama": "tarım ve orman bakanlığı 3 barista alımı tarım ve orman bakanlığı memur ebe ankara kamu iş ilanları sağlık personeli kurumu belirsiz ortaöğretim kpssli"
+ },
+ {
+  "id": "kr-1bxvxos",
+  "url": "https://www.tarimorman.gov.tr/DHDB",
+  "ozetUrl": "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-1-pide-ustasi-alimi",
+  "baslik": "Tarım ve Orman Bakanlığı 1 Pide Ustası Alımı",
+  "tarih": "2026-12-11",
+  "tarihBilinmiyor": false,
+  "kategori": "Kamu İş İlanları",
+  "kategoriSlug": "kamu-is-ilanlari",
+  "kaynakSlug": "kamu-is-ilanlari",
+  "kurum": "Tarım ve Orman Bakanlığı",
+  "sonBasvuru": "2026-12-15",
+  "baslangic": "2026-12-11",
+  "kontenjan": 1,
+  "puanTurleri": [],
+  "minPuan": null,
+  "ogrenim": [
+   "Ortaöğretim"
+  ],
+  "yayinda": true,
+  "detayVar": true,
+  "detayIstenen": true,
+  "eklendi": "2026-12-11",
+  "iller": [
+   "Ankara"
+  ],
+  "unvanlar": [
+   "Memur",
+   "ebe"
+  ],
+  "kpssSartli": true,
+  "yontem": "e-Devlet / Kariyer Kapısı",
+  "kaynak": "Kamu İş İlanları",
+  "ozet": "Tarım ve Orman Bakanlığı 1 Pide Ustası Alımı — Tarım ve Orman Bakanlığı · son başvuru 2026-12-15. (Derleyen: Kamu İş İlanları)",
+  "govdeMetni": "Tarım ve Orman Bakanlığı 1 Pide Ustası Alımı 2026 | MemurJet MemurJet ana sayfa Memur Alımı 2026 İş İlanları Maaşlar KPSS Forum Yeni Uygulamayı indir Pro &#x27;ya geç Giriş yap Ana Sayfa İş İlanları Tarım ve Orman Bakanlığı Tarım ve Orman Bakanlığı Sürekli işçi · Noter kurası + Sözlü sınav + Uygulamalı sınav · Online Tarım ve Orman Bakanlığı 1 Pide Ustası Alımı Ankara Çankaya da pide ustası alımı; başvuru İŞKUR üzerinden yapılır, adaylar Ankara nın listedeki ilçelerinde ikamet etmeli, 18-45 yaş aralığında olmalıdır. Başvurular noter kurası ve mülakat/uygulama sınavıyla sonuçlanır. Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık Başvuru sayfasına git Başvuru tarihleri 11–15 Aralık Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık 15 Aralık 2026 Başvuru sayfasına git Kadro 1 kişi Çalışma yeri Ankara İstihdam Sürekli işçi Resmi belgeyi gör PRO Kurumun asıl ilan metni PDF · 5 sayfa Uygulamada açılır Pozisyonlar ve kadrolar Aranan bölüm her pozisyonun altında yazılı. 1 pozisyon · 1 kadro Ünvan İl Kadro Öğrenim Pide Ustası Pide ustası, pide ustası yardımcısı veya fırıncı ustası olarak en az 1 yıl deneyim; ustalık, kalfalık veya MYK belgesi (yiyecek içecek / turizm otelcilik mezunlarında belge zorunlu değil); hijyen belgesi Birim: Tarım ve Orman Bakanlığı Kafeteryası · İŞKUR İş İlan No: 00009930827 Ortaöğretim Ankara Ankara 1 kadro Ortaöğretim Yeni ilanları ilk sen gör İlgilendiğin kadrolar için anlık bildirim al. Uygulamayı indir Bu ilan hakkında soru sor Başvuru, mülakat ya da kurum hakkında, daha önce bu yoldan geçenlere forumda sor. Forumda sor Başvuru şartları Şartları okurken nelere dikkat etmeli? Tüm adaylar için ✓ Öğrenim: Lise · Ortaöğretim (Lise ve Dengi) veya Yiyecek İçecek / Turizm Otelcilik bölümü mezunu ✓ Deneyim: 1 yıl · Pide Ustası, Pide Ustası Yardımcısı veya Fırıncı Ustası olarak en az 1 yıl mesleki deneyim ✓ Türk vatandaşı olmak ✓ 18-45 yaş arasında olmak (11.12.1981 - 15.12.2008 tarihleri arasında doğmuş olmak) ✓ Affa uğramış olsa bile devletin güvenliğine karşı, anayasal düzene karşı, millî savunmaya karşı, devlet sırlarına karşı, casusluk, cinsel saldırı, çocuğun cinsel istismarı, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık,",
+  "kadro": "Sağlık Personeli",
+  "kadroSlug": "saglik",
+  "kurumTuru": "Kurumu belirsiz",
+  "kurumTuruSlug": "belirsiz",
+  "aciliyet": {
+   "seviye": "hafta",
+   "yazi": "4 gün kaldı"
+  },
+  "durum": "acik",
+  "puanSinifi": "kpssli",
+  "puanTurleriUC": [
+   "P94"
+  ],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 4,
+  "arama": "tarım ve orman bakanlığı 1 pide ustası alımı tarım ve orman bakanlığı memur ebe ankara kamu iş ilanları sağlık personeli kurumu belirsiz ortaöğretim kpssli"
+ },
+ {
+  "id": "kr-1rnw1ye",
+  "url": "https://www.tarimorman.gov.tr/DHDB",
+  "ozetUrl": "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bak-1-asci-alimi",
+  "baslik": "Tarım ve Orman Bak. 1 Aşçı Alımı",
+  "tarih": "2026-12-11",
+  "tarihBilinmiyor": false,
+  "kategori": "Kamu İş İlanları",
+  "kategoriSlug": "kamu-is-ilanlari",
+  "kaynakSlug": "kamu-is-ilanlari",
+  "kurum": "Tarım ve Orman Bakanlığı",
+  "sonBasvuru": "2026-12-15",
+  "baslangic": "2026-12-11",
+  "kontenjan": 1,
+  "puanTurleri": [],
+  "minPuan": null,
+  "ogrenim": [
+   "Ortaöğretim"
+  ],
+  "yayinda": true,
+  "detayVar": true,
+  "detayIstenen": true,
+  "eklendi": "2026-12-11",
+  "iller": [
+   "Ankara"
+  ],
+  "unvanlar": [
+   "Aşçı"
+  ],
+  "kpssSartli": true,
+  "yontem": null,
+  "kaynak": "Kamu İş İlanları",
+  "ozet": "Tarım ve Orman Bak. 1 Aşçı Alımı — Tarım ve Orman Bakanlığı · son başvuru 2026-12-15. (Derleyen: Kamu İş İlanları)",
+  "govdeMetni": "Tarım ve Orman Bak. 1 Aşçı Alımı 2026 | MemurJet MemurJet ana sayfa Memur Alımı 2026 İş İlanları Maaşlar KPSS Forum Yeni Uygulamayı indir Pro &#x27;ya geç Giriş yap Ana Sayfa İş İlanları Tarım ve Orman Bakanlığı Tarım ve Orman Bakanlığı Sürekli işçi · Noter kurası + Sözlü sınav + Uygulamalı sınav · Online Tarım ve Orman Bak. 1 Aşçı Alımı Ankara Çankaya daki kafeteryada 1 aşçı alınacak. Yalnızca listedeki Ankara ilçelerinde ikamet edenler başvurabilir; en az lise mezunu, 1 yıl tecrübe ve ustalık, kalfalık veya MYK belgesi aranır. Aşçı Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık Başvuru sayfasına git Başvuru tarihleri 11–15 Aralık Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık 15 Aralık 2026 Başvuru sayfasına git Kadro 1 kişi Çalışma yeri Ankara İstihdam Sürekli işçi Resmi belgeyi gör PRO Kurumun asıl ilan metni PDF · 5 sayfa Uygulamada açılır Pozisyonlar ve kadrolar Aranan bölüm her pozisyonun altında yazılı. 1 pozisyon · 1 kadro Ünvan İl Kadro Öğrenim Aşçı Aşçılık Ustalık, Kalfalık veya MYK belgesi; yiyecek içecek ya da turizm otelcilik bölümü mezunlarında belge zorunlu değil, 1 yıl tecrübe aranır Çalışma Şekli: Daimi / Tam Zamanlı · İŞKUR İş İlan No: 00009930842 Ortaöğretim Ankara Ankara 1 kadro Ortaöğretim Yeni ilanları ilk sen gör İlgilendiğin kadrolar için anlık bildirim al. Uygulamayı indir Bu ilan hakkında soru sor Başvuru, mülakat ya da kurum hakkında, daha önce bu yoldan geçenlere forumda sor. Forumda sor Başvuru şartları Şartları okurken nelere dikkat etmeli? Tüm adaylar için ✓ Öğrenim: Lise · Ortaöğretim (Lise ve Dengi) veya Yiyecek İçecek / Turizm Otelcilik ✓ Deneyim: 1 yıl · SGK dan Aşçı ve Aşçı Yardımcısı olarak en az 1 yıl çalışma ✓ Türk vatandaşı olmak ✓ 18-45 yaş aralığında olmak (11.12.1981 - 15.12.2008 tarihleri arasında doğmuş) ✓ Affa uğramış olsa bile devletin güvenliğine karşı suçlar, anayasal düzene karşı suçlar, millî savunmaya karşı suçlar, devlet sırlarına karşı suçlar, casusluk, cinsel saldırı, çocuğun cinsel istismarı, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerl",
+  "kadro": "Sürekli İşçi",
+  "kadroSlug": "isci-daimi",
+  "kurumTuru": "Kurumu belirsiz",
+  "kurumTuruSlug": "belirsiz",
+  "aciliyet": {
+   "seviye": "hafta",
+   "yazi": "4 gün kaldı"
+  },
+  "durum": "acik",
+  "puanSinifi": "kpssli",
+  "puanTurleriUC": [
+   "P94"
+  ],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 4,
+  "arama": "tarım ve orman bak. 1 aşçı alımı tarım ve orman bakanlığı aşçı ankara kamu iş ilanları sürekli işçi kurumu belirsiz ortaöğretim kpssli"
+ },
+ {
+  "id": "kr-18dspnl",
+  "url": "https://www.tarimorman.gov.tr/DHDB",
+  "ozetUrl": "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-1-kadin-kuaforu-alimi",
+  "baslik": "Tarım ve Orman Bakanlığı 1 Kadın Kuaförü Alımı",
+  "tarih": "2026-12-11",
+  "tarihBilinmiyor": false,
+  "kategori": "Kamu İş İlanları",
+  "kategoriSlug": "kamu-is-ilanlari",
+  "kaynakSlug": "kamu-is-ilanlari",
+  "kurum": "Tarım ve Orman Bakanlığı",
+  "sonBasvuru": "2026-12-15",
+  "baslangic": "2026-12-11",
+  "kontenjan": 2026,
+  "puanTurleri": [],
+  "minPuan": null,
+  "ogrenim": [
+   "Ortaöğretim"
+  ],
+  "yayinda": true,
+  "detayVar": true,
+  "detayIstenen": true,
+  "eklendi": "2026-12-11",
+  "iller": [
+   "Ankara"
+  ],
+  "unvanlar": [
+   "Memur",
+   "uzman",
+   "ebe"
+  ],
+  "kpssSartli": true,
+  "yontem": null,
+  "kaynak": "Kamu İş İlanları",
+  "ozet": "Tarım ve Orman Bakanlığı 1 Kadın Kuaförü Alımı — Tarım ve Orman Bakanlığı · son başvuru 2026-12-15. (Derleyen: Kamu İş İlanları)",
+  "govdeMetni": "Tarım ve Orman Bakanlığı 1 Kadın Kuaförü Alımı 2026 MemurJet ana sayfa Memur Alımı 2026 İş İlanları Maaşlar KPSS Forum Yeni Uygulamayı indir Pro &#x27;ya geç Giriş yap Ana Sayfa İş İlanları Tarım ve Orman Bakanlığı Tarım ve Orman Bakanlığı Sürekli işçi · Noter kurası + Sözlü sınav + Uygulamalı sınav · Online Tarım ve Orman Bakanlığı 1 Kadın Kuaförü Alımı Çalışma yeri Ankara Çankaya (Lodumlu). Yalnızca ilanda sayılan Ankara ilçelerinde ikamet edenler başvurabilir, ilana 5 gün içinde İŞKUR e-Şube den başvurulur. Aranan en az 4 yıl kadın kuaförü deneyimidir. Kadın Kuaförü Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık Başvuru sayfasına git Başvuru tarihleri 11–15 Aralık Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık 15 Aralık 2026 Başvuru sayfasına git Kadro 1 kişi Çalışma yeri Ankara İstihdam Sürekli işçi Resmi belgeyi gör PRO Kurumun asıl ilan metni PDF · 5 sayfa Uygulamada açılır Pozisyonlar ve kadrolar Aranan bölüm her pozisyonun altında yazılı. 1 pozisyon · 1 kadro Ünvan İl Kadro Öğrenim Kadın Kuaförü Kadın kuaförü, en az 4 yıl deneyim, ustalık veya kalfalık belgesi, hijyen belgesi İŞKUR İş İlan No: 00009930888 Ortaöğretim Ankara Ankara 1 kadro Ortaöğretim Yeni ilanları ilk sen gör İlgilendiğin kadrolar için anlık bildirim al. Uygulamayı indir Bu ilan hakkında soru sor Başvuru, mülakat ya da kurum hakkında, daha önce bu yoldan geçenlere forumda sor. Forumda sor Başvuru şartları Şartları okurken nelere dikkat etmeli? Tüm adaylar için ✓ Öğrenim: Lise · Ortaöğretim veya dengi ✓ Deneyim: 4 yıl · Kadın Kuaförü mesleğinde en az 4 yıl deneyim (SGK hizmet bildirim cetveli ile belgelemeleri gerekmektedir) ✓ MEB onaylı Epilasyon-Depilasyon kurs bitirme belgesi (Halk Eğitim / Mesleki Eğitim Merkezi / MYK güzellik uzmanı seviye 4 belgesi) ✓ Ustalık veya Kalfalık Belgesi ✓ Hijyen eğitimi belgesi ✓ Erkek adaylar için askerlik yükümlülüğünü yerine getirmiş, muaf veya tecilli olmak ✓ Herhangi bir sosyal güvenlik kurumundan malullük aylığı almamak ✓ Kamu haklarından mahrum olmamak ✓ Kamu kurum ve kuruluşlarından herhangi bir sebeple görevinden veya mesleğinden ihraç edilmemiş olmak ✓ Adli Sicil Belgesi olmamak (01/12/2026 tarihi veya sonrası alınan) ✓ Görev",
+  "kadro": "Sağlık Personeli",
+  "kadroSlug": "saglik",
+  "kurumTuru": "Kurumu belirsiz",
+  "kurumTuruSlug": "belirsiz",
+  "aciliyet": {
+   "seviye": "hafta",
+   "yazi": "4 gün kaldı"
+  },
+  "durum": "acik",
+  "puanSinifi": "kpssli",
+  "puanTurleriUC": [
+   "P94"
+  ],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 4,
+  "arama": "tarım ve orman bakanlığı 1 kadın kuaförü alımı tarım ve orman bakanlığı memur uzman ebe ankara kamu iş ilanları sağlık personeli kurumu belirsiz ortaöğretim kpssli"
+ },
+ {
+  "id": "kr-4a9dj5",
+  "url": "https://www.tarimorman.gov.tr/DHDB",
+  "ozetUrl": "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-4-temizlik-gorevlisi-alimi",
+  "baslik": "Tarım ve Orman Bakanlığı 4 Temizlik Görevlisi Alımı",
+  "tarih": "2026-12-11",
+  "tarihBilinmiyor": false,
+  "kategori": "Kamu İş İlanları",
+  "kategoriSlug": "kamu-is-ilanlari",
+  "kaynakSlug": "kamu-is-ilanlari",
+  "kurum": "Tarım ve Orman Bakanlığı",
+  "sonBasvuru": "2026-12-15",
+  "baslangic": "2026-12-11",
+  "kontenjan": 2026,
+  "puanTurleri": [],
+  "minPuan": null,
+  "ogrenim": [
+   "Ortaöğretim"
+  ],
+  "yayinda": true,
+  "detayVar": true,
+  "detayIstenen": true,
+  "eklendi": "2026-12-11",
+  "iller": [
+   "Ankara"
+  ],
+  "unvanlar": [
+   "Temizlik Görevlisi"
+  ],
+  "kpssSartli": true,
+  "yontem": null,
+  "kaynak": "Kamu İş İlanları",
+  "ozet": "Tarım ve Orman Bakanlığı 4 Temizlik Görevlisi Alımı — Tarım ve Orman Bakanlığı · son başvuru 2026-12-15. (Derleyen: Kamu İş İlanları)",
+  "govdeMetni": "Tarım ve Orman Bakanlığı 4 Temizlik Görevlisi Alımı 2026 MemurJet ana sayfa Memur Alımı 2026 İş İlanları Maaşlar KPSS Forum Yeni Uygulamayı indir Pro &#x27;ya geç Giriş yap Ana Sayfa İş İlanları Tarım ve Orman Bakanlığı Tarım ve Orman Bakanlığı Sürekli işçi · Noter kurası + Sözlü sınav + Uygulamalı sınav · Online Tarım ve Orman Bakanlığı 4 Temizlik Görevlisi Alımı Ankara da ikamet eden, 18-45 yaş arası, ortaöğretim mezunu ve en az 1 yıl Genel Alan Temizleme Görevlisi/Meydancı deneyimi olan adaylar başvurabilir. Başvuru esube.iskur.gov.tr üzerinden yapılır; adaylar noter kurasıyla belirlenir. Genel Alan Temizleme Görevlisi/Meydancı (Engelli) Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık Başvuru sayfasına git Başvuru tarihleri 11–15 Aralık Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık 15 Aralık 2026 Başvuru sayfasına git Kadro 4 kişi Çalışma yeri Ankara İstihdam Sürekli işçi Resmi belgeyi gör PRO Kurumun asıl ilan metni PDF · 5 sayfa Uygulamada açılır Pozisyonlar ve kadrolar Aranan bölüm her pozisyonun altında yazılı. 1 pozisyon · 4 kadro Ünvan İl Kadro Öğrenim Genel Alan Temizleme Görevlisi/Meydancı 1 yıl Genel Alan Temizleme Görevlisi/Meydancı deneyimi, hijyen belgesi İŞKUR İş İlan No: 00009930946 Ortaöğretim Ankara Ankara 4 kadro Ortaöğretim Yeni ilanları ilk sen gör İlgilendiğin kadrolar için anlık bildirim al. Uygulamayı indir Bu ilan hakkında soru sor Başvuru, mülakat ya da kurum hakkında, daha önce bu yoldan geçenlere forumda sor. Forumda sor Başvuru şartları Şartları okurken nelere dikkat etmeli? Tüm adaylar için ✓ Öğrenim: Lise · Ortaöğretim (Lise ve Dengi) ✓ Deneyim: 1 yıl · Genel Alan Temizleme Görevlisi/Meydancı olarak en az 1 yıl çalışmış olmak (SGK hizmet bildirim cetveli ile belgelenmiş) ✓ Türk vatandaşı olmak (2527 sayılı Kanun hükümleri saklı) ✓ İlan yayınlandığı gün itibariyle 46 yaşından gün almamış olmak (11.12.1981 tarihinden sonra doğmak) ✓ İlan son günü itibariyle 18 yaşını tamamlamış olmak (15.12.2008 tarihinden önce doğmak) ✓ Devletin güvenliğine karşı suçlar, anayasal düzene ve işleyişine karşı suçlar, millî savunmaya karşı suçlar, devlet sırlarına karşı suçlar, casusluk, cinsel saldırı, çocuğun cinsel istismarı, zim",
+  "kadro": "Engelli / Eski Hükümlü",
+  "kadroSlug": "engelli",
+  "kurumTuru": "Kurumu belirsiz",
+  "kurumTuruSlug": "belirsiz",
+  "aciliyet": {
+   "seviye": "hafta",
+   "yazi": "4 gün kaldı"
+  },
+  "durum": "acik",
+  "puanSinifi": "kpssli",
+  "puanTurleriUC": [
+   "P94"
+  ],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 4,
+  "arama": "tarım ve orman bakanlığı 4 temizlik görevlisi alımı tarım ve orman bakanlığı temizlik görevlisi ankara kamu iş ilanları engelli / eski hükümlü kurumu belirsiz ortaöğretim kpssli"
+ },
+ {
+  "id": "kr-trxd6g",
+  "url": "https://www.tarimorman.gov.tr/DHDB",
+  "ozetUrl": "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-1-erkek-berberi-alimi",
+  "baslik": "Tarım ve Orman Bakanlığı 1 Erkek Berberi Alımı",
+  "tarih": "2026-12-11",
+  "tarihBilinmiyor": false,
+  "kategori": "Kamu İş İlanları",
+  "kategoriSlug": "kamu-is-ilanlari",
+  "kaynakSlug": "kamu-is-ilanlari",
+  "kurum": "Tarım ve Orman Bakanlığı",
+  "sonBasvuru": "2026-12-15",
+  "baslangic": "2026-12-11",
+  "kontenjan": 2026,
+  "puanTurleri": [],
+  "minPuan": 80,
+  "ogrenim": [
+   "Ortaöğretim"
+  ],
+  "yayinda": true,
+  "detayVar": true,
+  "detayIstenen": true,
+  "eklendi": "2026-12-11",
+  "iller": [
+   "Ankara"
+  ],
+  "unvanlar": [
+   "Memur",
+   "ebe"
+  ],
+  "kpssSartli": true,
+  "yontem": null,
+  "kaynak": "Kamu İş İlanları",
+  "ozet": "Tarım ve Orman Bakanlığı 1 Erkek Berberi Alımı — Tarım ve Orman Bakanlığı · son başvuru 2026-12-15. (Derleyen: Kamu İş İlanları)",
+  "govdeMetni": "Tarım ve Orman Bakanlığı 1 Erkek Berberi Alımı 2026 MemurJet ana sayfa Memur Alımı 2026 İş İlanları Maaşlar KPSS Forum Yeni Uygulamayı indir Pro &#x27;ya geç Giriş yap Ana Sayfa İş İlanları Tarım ve Orman Bakanlığı Tarım ve Orman Bakanlığı Sürekli işçi · Noter kurası + Sözlü sınav + Uygulamalı sınav · Online Tarım ve Orman Bakanlığı 1 Erkek Berberi Alımı Ankara Çankaya daki Tarım ve Orman Bakanlığı kafeteryası için erkek berberi alınır. Başvuru İŞKUR dan yapılır; yalnız ilanda sayılan Ankara ilçelerinde ikamet edenler başvurabilir. Adaylar noter kurasıyla belirlenir. Erkek Berberi (Erkek Kuaförü) Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık Başvuru sayfasına git Başvuru tarihleri 11–15 Aralık Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık 15 Aralık 2026 Başvuru sayfasına git Kadro 1 kişi Çalışma yeri Ankara İstihdam Sürekli işçi Resmi belgeyi gör PRO Kurumun asıl ilan metni PDF · 5 sayfa Uygulamada açılır Pozisyonlar ve kadrolar Aranan bölüm her pozisyonun altında yazılı. 1 pozisyon · 1 kadro Ünvan İl Kadro Öğrenim Erkek Berberi (Erkek Kuaförü) Erkek Berberi (Erkek Kuaförü), en az 3 yıl deneyim, hijyen belgesi İŞKUR İş İlan No: 00009930963 Ortaöğretim Ankara Ankara 1 kadro Ortaöğretim Yeni ilanları ilk sen gör İlgilendiğin kadrolar için anlık bildirim al. Uygulamayı indir Bu ilan hakkında soru sor Başvuru, mülakat ya da kurum hakkında, daha önce bu yoldan geçenlere forumda sor. Forumda sor Başvuru şartları Şartları okurken nelere dikkat etmeli? Tüm adaylar için ✓ Öğrenim: Lise · Ortaöğretim (Lise ve Dengi) ✓ Deneyim: 3 yıl · Erkek Berberi olarak en az 3 yıl meslekte çalışmış olmak (SGK hizmet bildirim cetveli ile belgelenecek) ✓ Türk vatandaşı olmak (2527 sayılı Kanun hükümleri saklı) ✓ Askerlik yükümlülüğünü yapmış, muaf veya tecilli olmak ✓ 18-45 yaş aralığında olmak (11.12.1981 - 15.12.2008 doğumlular) ✓ Affa uğramış olsa bile devletin güvenliğine karşı suçlar, anayasal düzene karşı suçlar, millî savunmaya karşı suçlar, devlet sırlarına karşı suçlar, casusluk, cinsel saldırı, çocuğun cinsel istismarı, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifa",
+  "kadro": "Sağlık Personeli",
+  "kadroSlug": "saglik",
+  "kurumTuru": "Kurumu belirsiz",
+  "kurumTuruSlug": "belirsiz",
+  "aciliyet": {
+   "seviye": "hafta",
+   "yazi": "4 gün kaldı"
+  },
+  "durum": "acik",
+  "puanSinifi": "kpssli",
+  "puanTurleriUC": [
+   "P94"
+  ],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 4,
+  "arama": "tarım ve orman bakanlığı 1 erkek berberi alımı tarım ve orman bakanlığı memur ebe ankara kamu iş ilanları sağlık personeli kurumu belirsiz ortaöğretim kpssli"
+ },
+ {
+  "id": "kr-db7q23",
+  "url": "https://www.tarimorman.gov.tr/DHDB",
+  "ozetUrl": "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-1-bulasikci-alimi",
+  "baslik": "Tarım ve Orman Bakanlığı 1 Bulaşıkçı Alımı",
+  "tarih": "2026-12-11",
+  "tarihBilinmiyor": false,
+  "kategori": "Kamu İş İlanları",
+  "kategoriSlug": "kamu-is-ilanlari",
+  "kaynakSlug": "kamu-is-ilanlari",
+  "kurum": "Tarım ve Orman Bakanlığı",
+  "sonBasvuru": "2026-12-15",
+  "baslangic": "2026-12-11",
+  "kontenjan": 1,
+  "puanTurleri": [],
+  "minPuan": null,
+  "ogrenim": [
+   "Ortaöğretim"
+  ],
+  "yayinda": true,
+  "detayVar": true,
+  "detayIstenen": true,
+  "eklendi": "2026-12-11",
+  "iller": [
+   "Ankara"
+  ],
+  "unvanlar": [
+   "Memur",
+   "ebe"
+  ],
+  "kpssSartli": true,
+  "yontem": null,
+  "kaynak": "Kamu İş İlanları",
+  "ozet": "Tarım ve Orman Bakanlığı 1 Bulaşıkçı Alımı — Tarım ve Orman Bakanlığı · son başvuru 2026-12-15. (Derleyen: Kamu İş İlanları)",
+  "govdeMetni": "Tarım ve Orman Bakanlığı 1 Bulaşıkçı Alımı 2026 | MemurJet MemurJet ana sayfa Memur Alımı 2026 İş İlanları Maaşlar KPSS Forum Yeni Uygulamayı indir Pro &#x27;ya geç Giriş yap Ana Sayfa İş İlanları Tarım ve Orman Bakanlığı Tarım ve Orman Bakanlığı Sürekli işçi · Noter kurası + Sözlü sınav + Uygulamalı sınav · Online Tarım ve Orman Bakanlığı 1 Bulaşıkçı Alımı Ankara ilinde Tarım ve Orman Bakanlığı Kafeteryası için 1 bulaşıkçı alınacak. Yalnız ilanda sayılan Ankara ilçelerinde ikamet edenler başvurabilir; başvuru İŞKUR e-Şube üzerinden yapılır. Bulaşıkçı Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık Başvuru sayfasına git Başvuru tarihleri 11–15 Aralık Başlangıç 11 Aralık 11 Aralık 2026 Son başvuru 15 Aralık 15 Aralık 2026 Başvuru sayfasına git Kadro 1 kişi Çalışma yeri Ankara İstihdam Sürekli işçi Resmi belgeyi gör PRO Kurumun asıl ilan metni PDF · 5 sayfa Uygulamada açılır Pozisyonlar ve kadrolar Aranan bölüm her pozisyonun altında yazılı. 1 pozisyon · 1 kadro Ünvan İl Kadro Öğrenim Bulaşıkçı (Stevard) En az 1 yıl bulaşıkçı deneyimi, hijyen belgesi Birim: Tarım ve Orman Bakanlığı Kafeteryası · İŞKUR İş İlan No: 00009930980 Ortaöğretim Ankara Ankara 1 kadro Ortaöğretim Yeni ilanları ilk sen gör İlgilendiğin kadrolar için anlık bildirim al. Uygulamayı indir Bu ilan hakkında soru sor Başvuru, mülakat ya da kurum hakkında, daha önce bu yoldan geçenlere forumda sor. Forumda sor Başvuru şartları Şartları okurken nelere dikkat etmeli? Tüm adaylar için ✓ Öğrenim: Lise · Ortaöğretim (Lise ve Dengi) ✓ Deneyim: 1 yıl · Bu meslekte en az 1 yıl deneyim (SGK tarafından belgelendirilen bulaşıkçı deneyimi) ✓ Türk vatandaşı olmak ✓ 18-45 yaşında olmak (11.12.1981 - 15.12.2008 tarihleri arasında doğmuş olmak) ✓ Askerliğini yapmış olmak, muaf olmak veya tecilli olmak ✓ Devletin güvenliğine karşı suçlar, anayasal düzene ve işleyişine karşı suçlar, millî savunmaya karşı suçlar, devlet sırlarına karşı suçlar, casusluk, cinsel saldırı, çocuğun cinsel istismarı, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaç",
+  "kadro": "Sağlık Personeli",
+  "kadroSlug": "saglik",
+  "kurumTuru": "Kurumu belirsiz",
+  "kurumTuruSlug": "belirsiz",
+  "aciliyet": {
+   "seviye": "hafta",
+   "yazi": "4 gün kaldı"
+  },
+  "durum": "acik",
+  "puanSinifi": "kpssli",
+  "puanTurleriUC": [
+   "P94"
+  ],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 4,
+  "arama": "tarım ve orman bakanlığı 1 bulaşıkçı alımı tarım ve orman bakanlığı memur ebe ankara kamu iş ilanları sağlık personeli kurumu belirsiz ortaöğretim kpssli"
  },
  {
   "id": "87201",
@@ -7839,6 +8377,93 @@
   "kalanGun": 11,
   "ozet": "Alanya Alaaddin Keykubat Üniversitesi Rektörlüğü 4/B Sözleşmeli Personel Alım İlanı (Sözleşmeli Personel İlanları). Kaynak derlemesi: Kadro Atlası.",
   "arama": "alanya alaaddin keykubat üniversitesi rektörlüğü: 4/b sözleşmeli personel alım ilanı alanya alaaddin keykubat üniversitesi rektörlüğü sözleşmeli personel 4/b sözleşmeli personel sözleşmeli personel (4/b) üniversite kpss dışı kpss'siz"
+ },
+ {
+  "id": "ka-1lomu7h",
+  "url": "https://kadroatlasi.com.tr/ilan/ankara-kalkinma-ajansi-2026-12-07-7022fc",
+  "ozetUrl": "https://kadroatlasi.com.tr/ilan/ankara-kalkinma-ajansi-2026-12-07-7022fc",
+  "baslik": "Ankara Kalkınma Ajansı: Personel Alımı",
+  "tarih": "2026-12-07",
+  "kategori": "4/B Sözleşmeli Personel",
+  "kategoriSlug": "4b-ilanlari",
+  "kaynakSlug": "kadro-atlasi",
+  "kurum": "Ankara Kalkınma Ajansı",
+  "sonBasvuru": "2027-01-11",
+  "baslangic": null,
+  "kontenjan": 2,
+  "puanTurleri": [],
+  "minPuan": null,
+  "kpssSartli": false,
+  "ogrenim": [],
+  "iller": [
+   "Ankara"
+  ],
+  "unvanlar": [
+   "Personel",
+   "Sözleşmeli Personel"
+  ],
+  "yayinda": false,
+  "detayVar": true,
+  "eklendi": "2026-12-11",
+  "yontem": null,
+  "kaynak": "Kariyer Kapısı",
+  "ozet": "Ankara Kalkınma Ajansı Personel Alımı (Sözleşmeli Personel İlanları). Kaynak derlemesi: Kadro Atlası.",
+  "govdeMetni": "",
+  "kadro": "Sözleşmeli Personel (4/B)",
+  "kadroSlug": "sozlesmeli",
+  "kurumTuru": "Bakanlık / Genel Müdürlük",
+  "kurumTuruSlug": "bakanlik",
+  "aciliyet": null,
+  "durum": "acik",
+  "puanSinifi": "kpss-disi",
+  "puanTurleriUC": [],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 31,
+  "arama": "ankara kalkınma ajansı: personel alımı ankara kalkınma ajansı personel sözleşmeli personel ankara 4/b sözleşmeli personel sözleşmeli personel (4/b) bakanlık / genel müdürlük kpss dışı kpss'siz"
+ },
+ {
+  "id": "ka-staw9j",
+  "url": "https://kadroatlasi.com.tr/ilan/sosyal-guvenlik-kurumu-2026-11-17-6a34cb",
+  "ozetUrl": "https://kadroatlasi.com.tr/ilan/sosyal-guvenlik-kurumu-2026-11-17-6a34cb",
+  "baslik": "Sosyal Güvenlik Kurumu Başkanlığı: Müfettiş Yardımcılığı Giriş Sınavı Duyurusu 2026",
+  "tarih": "2026-12-07",
+  "kategori": "KPSS-A (Kurum Giriş Sınavları)",
+  "kategoriSlug": "kpss-a-ilanlari",
+  "kaynakSlug": "kadro-atlasi",
+  "kurum": "Sosyal Güvenlik Kurumu Başkanlığı",
+  "sonBasvuru": "2026-12-18",
+  "baslangic": null,
+  "kontenjan": 50,
+  "puanTurleri": [],
+  "minPuan": null,
+  "kpssSartli": false,
+  "ogrenim": [],
+  "iller": [],
+  "unvanlar": [
+   "Müfettiş",
+   "Memur"
+  ],
+  "yayinda": true,
+  "detayVar": true,
+  "eklendi": "2026-12-11",
+  "yontem": null,
+  "kaynak": "Kariyer Kapısı",
+  "ozet": "Sosyal Güvenlik Kurumu Başkanlığı Müfettiş Yardımcılığı Giriş Sınavı Duyurusu 2026 (A Grubu Memur (Kariyer Meslek)). Kaynak derlemesi: Kadro Atlası.",
+  "govdeMetni": "",
+  "kadro": "KPSS-A / Kurum Sınavlı",
+  "kadroSlug": "kpss-a",
+  "kurumTuru": "Bakanlık / Genel Müdürlük",
+  "kurumTuruSlug": "bakanlik",
+  "aciliyet": {
+   "seviye": "hafta",
+   "yazi": "7 gün kaldı"
+  },
+  "durum": "acik",
+  "puanSinifi": "kpss-disi",
+  "puanTurleriUC": [],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 7,
+  "arama": "sosyal güvenlik kurumu başkanlığı: müfettiş yardımcılığı giriş sınavı duyurusu 2026 sosyal güvenlik kurumu başkanlığı müfettiş memur kpss-a (kurum giriş sınavları) kpss-a / kurum sınavlı bakanlık / genel müdürlük kpss dışı kpss'siz"
  },
  {
   "id": "sbb-12vqgp9",

@@ -91,6 +91,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Tarım ve Orman Bakanlığı",
+  "puanTuru": "P94",
+  "min": 80,
+  "ust": 80,
+  "ilan": 1,
+  "ogrenim": "Ortaöğretim"
+ },
+ {
+  "yil": "2026",
   "kurum": "Nükleer Düzenleme Kurumu",
   "puanTuru": "P3",
   "min": 80,
