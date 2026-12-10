@@ -95,8 +95,17 @@
   "puanTuru": "P3",
   "min": 80,
   "ust": 80,
-  "ilan": 1,
+  "ilan": 2,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Savunma Bakanlığı",
+  "puanTuru": "P94",
+  "min": 80,
+  "ust": 80,
+  "ilan": 1,
+  "ogrenim": "Ortaöğretim"
  },
  {
   "yil": "2026",
@@ -664,6 +673,15 @@
   "ust": 60,
   "ilan": 1,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kanun ile Jandarma Genel Komutanlığı",
+  "puanTuru": "P93",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
