@@ -91,6 +91,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Nükleer Düzenleme Kurumu",
+  "puanTuru": "P3",
+  "min": 80,
+  "ust": 80,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "T.C. Zafer Kalkınma Ajansı",
   "puanTuru": "P3",
   "min": 80,
