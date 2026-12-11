@@ -154,10 +154,37 @@
  },
  {
   "yil": "2026",
+  "kurum": "Yükseköğretim Kalite Kurulu Başkanlığı",
+  "puanTuru": "P3",
+  "min": 75,
+  "ust": 75,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Yükseköğretim Kalite Kurulu",
   "puanTuru": "P3",
   "min": 75,
   "ust": 75,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kırklareli Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kırklareli Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
   "ilan": 1,
   "ogrenim": "Lisans"
  },
@@ -401,7 +428,7 @@
   "puanTuru": "P93",
   "min": 70,
   "ust": 70,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
