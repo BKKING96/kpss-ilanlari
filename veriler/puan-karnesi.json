@@ -487,15 +487,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Marmara Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Güvenlik Öğretmen KPSS Merkezi",
   "puanTuru": "P93",
   "min": 70,
@@ -698,6 +689,15 @@
   "puanTuru": "P3",
   "min": 60,
   "ust": 60,
+  "ilan": 3,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Marmara Üniversitesi",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 70,
   "ilan": 2,
   "ogrenim": "Lisans"
  },
