@@ -2951,7 +2951,7 @@
   "kpssSartli": true,
   "yontem": "e-Devlet / Kariyer Kapısı",
   "kaynak": "Kamu İş İlanları",
-  "ozet": "Çanakkale Onsekiz Mart Üniversitesi 2 Psikolog Alımı — Çanakkale Onsekiz Mart Üniversitesi · son başvuru 2026-12-25. (Derleyen: Kamu İş İlanları)",
+  "ozet": "Çanakkale Onsekiz Mart Üniversitesi 2 Psikolog Alımı. (Derleyen: Kamu İş İlanları — şartlar kaynak sayfada)",
   "govdeMetni": "Çanakkale Onsekiz Mart Üniversitesi 2 Psikolog Alımı 2026 MemurJet ana sayfa Memur Alımı 2026 İş İlanları Maaşlar KPSS Forum Yeni Uygulamayı indir Pro &#x27;ya geç Giriş yap Ana Sayfa İş İlanları Çanakkale Onsekiz Mart Üniversitesi Çanakkale Onsekiz Mart Üniversitesi 4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı Çanakkale Onsekiz Mart Üniversitesi 2 Psikolog Alımı Psikolog kadrosuna KPSS P3 sıralamasıyla alım yapılacak; sınav yok, KPSS puanı en yüksek adaydan başlanarak asıl ve yedek liste belirlenecek. Başvuru Kariyer Kapısı üzerinden yapılır. Psikolog Başlangıç 11 Aralık, 09:00 11 Aralık 2026, 09:00 Son başvuru 25 Aralık, 13:00 Kariyer Kapısı nda başvur Başvuru tarihleri 11–25 Aralık Başlangıç 11 Aralık, 09:00 11 Aralık 2026, 09:00 Son başvuru 25 Aralık, 13:00 25 Aralık 2026, 13:00 Kariyer Kapısı nda başvur Kadro 2 kişi Çalışma yeri Çanakkale KPSS P3 (≥ 60) 2026 KPSS sonucu İstihdam 4/B Sözleşmeli Resmi belgeyi gör PRO Kurumun asıl ilan metni PDF · 2 sayfa Uygulamada açılır Pozisyonlar ve kadrolar Aranan bölüm her pozisyonun altında yazılı. 1 pozisyon · 2 kadro Ünvan Kadro KPSS Öğrenim Psikolog Psikoloji lisans programı mezunu; Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olmak (belgelendirmek şartıyla) Lisans P3 ≥ 60 2 kadro P3 ≥ 60 Lisans Yeni ilanları ilk sen gör İlgilendiğin kadrolar için anlık bildirim al. Uygulamayı indir Bu ilan hakkında soru sor Başvuru, mülakat ya da kurum hakkında, daha önce bu yoldan geçenlere forumda sor. Forumda sor Başvuru şartları Şartları okurken nelere dikkat etmeli? Tüm adaylar için ✓ Öğrenim: Lisans · Psikoloji ✓ Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olmak ✓ Görevini devamlı yapmasına engel olabilecek sağlık sorunu ve benzeri engeli bulunmamak ✓ Erkek adaylar için askerlikle ilişiği bulunmamak (yapmış olmak, tecilli olmak veya muaf olmak) ✓ 657 Sayılı Devlet Memurları Kanunu nun 48 inci maddesinin (A) bendinde belirtilen şartları taşımak ✓ KPSS B grubu sınavından en az 60 puan almış olmak ✓ Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak ✓ Güvenlik Soruşturması ve Arşiv Araştırması sonucu olumlu olmak ✓ Belirtilen suçlardan mahkûm olmamak Pozisyona",
   "kadro": "Sözleşmeli Personel (4/B)",
   "kadroSlug": "sozlesmeli",
@@ -2965,7 +2965,56 @@
   ],
   "kpssTuruBiliniyor": true,
   "kalanGun": 14,
-  "arama": "çanakkale onsekiz mart üniversitesi 2 psikolog alımı çanakkale onsekiz mart üniversitesi memur sözleşmeli personel çanakkale kamu iş ilanları sözleşmeli personel (4/b) üniversite p3 lisans kpssli"
+  "arama": "çanakkale onsekiz mart üniversitesi 2 psikolog alımı çanakkale onsekiz mart üniversitesi memur sözleşmeli personel çanakkale kamu iş ilanları sözleşmeli personel (4/b) üniversite p3 lisans p3 kpssli"
+ },
+ {
+  "id": "kr-1ietge5",
+  "url": "https://kariyerkapisi.gov.tr/isealim",
+  "ozetUrl": "https://www.memurjet.com/is-ilanlari/tika-20-alan-uzmani-alimi",
+  "baslik": "TİKA 20 Alan Uzmanı Alımı",
+  "tarih": "2026-12-11",
+  "tarihBilinmiyor": false,
+  "kategori": "Kamu İş İlanları",
+  "kategoriSlug": "kamu-is-ilanlari",
+  "kaynakSlug": "kamu-is-ilanlari",
+  "kurum": "Sayfa İş İlanları Türk İşbirliği ve Koordinasyon Ajansı",
+  "sonBasvuru": "2026-12-23",
+  "baslangic": "2026-12-14",
+  "kontenjan": 20,
+  "puanTurleri": [],
+  "minPuan": null,
+  "ogrenim": [
+   "Lisans"
+  ],
+  "yayinda": true,
+  "detayVar": true,
+  "detayIstenen": true,
+  "eklendi": "2026-12-11",
+  "iller": [
+   "Ankara"
+  ],
+  "unvanlar": [
+   "Uzman",
+   "uzman"
+  ],
+  "kpssSartli": true,
+  "yontem": "e-Devlet / Kariyer Kapısı",
+  "kaynak": "Kamu İş İlanları",
+  "ozet": "TİKA 20 Alan Uzmanı Alımı — Sayfa İş İlanları Türk İşbirliği ve Koordinasyon Ajansı · son başvuru 2026-12-23. (Derleyen: Kamu İş İlanları)",
+  "govdeMetni": "TİKA 20 Alan Uzmanı Alımı 2026 | MemurJet MemurJet ana sayfa Memur Alımı 2026 İş İlanları Maaşlar KPSS Forum Yeni Uygulamayı indir Pro &#x27;ya geç Giriş yap Ana Sayfa İş İlanları Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı 4/B Sözleşmeli · Yazılı sınav + Sözlü sınav · e-Devlet / Kariyer Kapısı TİKA 20 Alan Uzmanı Alımı Ankara da yazılı ve sözlü sınavla 4 pozisyon grubunda alım yapılır; KPSS aranmaz. Adaylar yalnızca bir pozisyon grubu, bir mezuniyet ve bir yabancı dil seçebilir. Başlangıç 14 Aralık, 09:00 14 Aralık 2026, 09:00 Son başvuru 23 Aralık, 23:59 Kariyer Kapısı nda başvur Başvuru tarihleri 14–23 Aralık Başlangıç 14 Aralık, 09:00 14 Aralık 2026, 09:00 Son başvuru 23 Aralık, 23:59 23 Aralık 2026, 23:59 Kariyer Kapısı nda başvur Kadro 20 kişi Çalışma yeri Ankara İstihdam 4/B Sözleşmeli Resmi belgeyi gör PRO Kurumun asıl ilan metni PDF · 6 sayfa Uygulamada açılır Pozisyonlar ve kadrolar Aranan bölüm her pozisyonun altında yazılı. 4 pozisyon · 20 kadro Ünvan İl Kadro Öğrenim Alan Uzmanı 1 Hukuk, İİBF, Siyasal Bilgiler, İktisat, İşletme fakülteleri; Kamu Yönetimi, Uluslararası İlişkiler, Maliye vb. lisans programları Lisans Ankara Ankara 10 kadro Lisans Alan Uzmanı 2 Arapça, Fransızca, İspanyolca, Rusça dil ve edebiyatı veya mütercim-tercümanlık, Çeviribilim Lisans Ankara Ankara 3 kadro Lisans Alan Uzmanı 3 İletişim fakülteleri; Medya ve İletişim, Halkla İlişkiler, Gazetecilik, Radyo Televizyon ve Sinema vb. programlar Lisans Ankara Ankara 3 kadro Lisans Alan Uzmanı 4 Elektrik-Elektronik, Makine, Bilgisayar/Yazılım/Siber Güvenlik/Yapay Zekâ Mühendisliği, İç Mimarlık, Kültür Varlıklarını Koruma ve Onarım Lisans Ankara Ankara 4 kadro Lisans Yeni ilanları ilk sen gör İlgilendiğin kadrolar için anlık bildirim al. Uygulamayı indir Bu ilan hakkında soru sor Başvuru, mülakat ya da kurum hakkında, daha önce bu yoldan geçenlere forumda sor. Forumda sor Başvuru şartları Şartları okurken nelere dikkat etmeli? Tüm adaylar için ✓ Öğrenim: Lisans · Alan Uzmanı 1: Hukuk, İktisadi ve İdari Bilimler, Siyasal Bilgiler, İktisat veya İşletme fakülteleri; Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Ekonomi, Ulusl",
+  "kadro": "Sözleşmeli Personel (4/B)",
+  "kadroSlug": "sozlesmeli",
+  "kurumTuru": "Bakanlık / Genel Müdürlük",
+  "kurumTuruSlug": "bakanlik",
+  "aciliyet": null,
+  "durum": "acik",
+  "puanSinifi": "kpssli",
+  "puanTurleriUC": [
+   "P3"
+  ],
+  "kpssTuruBiliniyor": false,
+  "kalanGun": 12,
+  "arama": "tika 20 alan uzmanı alımı sayfa iş ilanları türk işbirliği ve koordinasyon ajansı uzman uzman ankara kamu iş ilanları sözleşmeli personel (4/b) bakanlık / genel müdürlük lisans kpssli"
  },
  {
   "id": "87201",
