@@ -190,6 +190,33 @@
  },
  {
   "yil": "2026",
+  "kurum": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Kırklareli Üniversitesi",
   "puanTuru": "P93",
   "min": 70,
