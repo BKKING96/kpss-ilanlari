@@ -91,33 +91,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Tarım ve Orman Bakanlığı",
-  "puanTuru": "P94",
-  "min": 80,
-  "ust": 80,
-  "ilan": 1,
-  "ogrenim": "Ortaöğretim"
- },
- {
-  "yil": "2026",
-  "kurum": "Nükleer Düzenleme Kurumu",
-  "puanTuru": "P3",
-  "min": 80,
-  "ust": 80,
-  "ilan": 3,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Savunma Bakanlığı",
-  "puanTuru": "P94",
-  "min": 80,
-  "ust": 80,
-  "ilan": 1,
-  "ogrenim": "Ortaöğretim"
- },
- {
-  "yil": "2026",
   "kurum": "T.C. Zafer Kalkınma Ajansı",
   "puanTuru": "P3",
   "min": 80,
@@ -154,75 +127,12 @@
  },
  {
   "yil": "2026",
-  "kurum": "Yükseköğretim Kalite Kurulu Başkanlığı",
-  "puanTuru": "P3",
-  "min": 75,
-  "ust": 75,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Yükseköğretim Kalite Kurulu",
   "puanTuru": "P3",
   "min": 75,
   "ust": 75,
   "ilan": 1,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Kırklareli Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Kırklareli Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Akhisar Belediye Başkanlığı",
-  "puanTuru": "P3",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Eleşkirt Belediye Başkanlığı",
-  "puanTuru": "P3",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Bursa Teknik Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 2,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Ana Sayfa İş İlanları Alanya Alaaddin Keykubat Üniversitesi",
-  "puanTuru": "P3",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
@@ -317,7 +227,7 @@
  {
   "yil": "2026",
   "kurum": "Ana Sayfa İş İlanları Ankara Hacı Bayram Veli Üniversitesi",
-  "puanTuru": "P93",
+  "puanTuru": "P3",
   "min": 70,
   "ust": 70,
   "ilan": 1,
@@ -455,7 +365,7 @@
   "puanTuru": "P93",
   "min": 70,
   "ust": 70,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -464,7 +374,7 @@
   "puanTuru": "P94",
   "min": 70,
   "ust": 70,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -496,6 +406,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Dışişleri Bakanlığı",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Karşıyaka Belediyesi",
   "puanTuru": "P3",
   "min": 70,
@@ -507,6 +426,15 @@
   "yil": "2026",
   "kurum": "Marmara Üniversitesi",
   "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Marmara Üniversitesi",
+  "puanTuru": "P94",
   "min": 70,
   "ust": 70,
   "ilan": 1,
@@ -712,53 +640,8 @@
  },
  {
   "yil": "2026",
-  "kurum": "Çanakkale Onsekiz Mart Üniversitesi",
-  "puanTuru": "P3",
-  "min": 60,
-  "ust": 60,
-  "ilan": 3,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Marmara Üniversitesi",
-  "puanTuru": "P94",
-  "min": 60,
-  "ust": 70,
-  "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Eyyübiye Belediye Başkanlığı",
-  "puanTuru": "P3",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Kanun ile Jandarma Genel Komutanlığı",
-  "puanTuru": "P93",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Munzur Üniversitesi",
   "puanTuru": "P3",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Munzur Üniversitesi",
-  "puanTuru": "P94",
   "min": 60,
   "ust": 60,
   "ilan": 1,
@@ -768,6 +651,15 @@
   "yil": "2026",
   "kurum": "Munzur Üniversitesi",
   "puanTuru": "P93",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Munzur Üniversitesi",
+  "puanTuru": "P94",
   "min": 60,
   "ust": 60,
   "ilan": 1,
@@ -806,7 +698,7 @@
   "puanTuru": "P93",
   "min": 60,
   "ust": 60,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -851,7 +743,7 @@
   "puanTuru": "P93",
   "min": 60,
   "ust": 60,
-  "ilan": 4,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -878,7 +770,7 @@
   "puanTuru": "P94",
   "min": 60,
   "ust": 60,
-  "ilan": 3,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -1045,60 +937,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Alanya Alaaddin Keykubat Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Alanya Alaaddin Keykubat Üniversitesi",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Sinop Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Tarım Bakanlığı",
-  "puanTuru": "P3",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Tarım Bakanlığı",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Tarım Bakanlığı",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "İnönü Üniversitesi",
   "puanTuru": "P93",
   "min": 50,
@@ -1117,8 +955,26 @@
  },
  {
   "yil": "2026",
+  "kurum": "Eğitim Bakanlığı",
+  "puanTuru": "P3",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ortaöğretim"
+ },
+ {
+  "yil": "2026",
   "kurum": "Bursa Teknik Üniversitesi",
   "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Bursa Teknik Üniversitesi",
+  "puanTuru": "P94",
   "min": 50,
   "ust": 50,
   "ilan": 1,
