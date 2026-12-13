@@ -19,6 +19,33 @@
  },
  {
   "yil": "2026",
+  "kurum": "Hakimler ve Savcılar Kurulu",
+  "puanTuru": "P3",
+  "min": 94,
+  "ust": 94,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Hakimler ve Savcılar Kurulu",
+  "puanTuru": "P94",
+  "min": 94,
+  "ust": 94,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Hakimler ve Savcılar Kurulu",
+  "puanTuru": "P93",
+  "min": 94,
+  "ust": 94,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Bandırma Onyedi Eylül Üniversitesi",
   "puanTuru": "P94",
   "min": 94,
@@ -327,33 +354,6 @@
   "yil": "2026",
   "kurum": "Türk-Alman Üniversitesi",
   "puanTuru": "P3",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Hakimler ve Savcılar Kurulu",
-  "puanTuru": "P3",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Hakimler ve Savcılar Kurulu",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Hakimler ve Savcılar Kurulu",
-  "puanTuru": "P94",
   "min": 70,
   "ust": 70,
   "ilan": 1,
