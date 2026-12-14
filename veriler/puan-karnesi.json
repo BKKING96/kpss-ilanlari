@@ -605,15 +605,6 @@
  {
   "yil": "2026",
   "kurum": "Adalet Bakanlığı",
-  "puanTuru": "P3",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Adalet Bakanlığı",
   "puanTuru": "P93",
   "min": 70,
   "ust": 70,
@@ -744,6 +735,15 @@
   "min": 65,
   "ust": 65,
   "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Adalet Bakanlığı",
+  "puanTuru": "P3",
+  "min": 60,
+  "ust": 70,
+  "ilan": 2,
   "ogrenim": "Ön lisans"
  },
  {
