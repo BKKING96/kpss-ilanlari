@@ -73,6 +73,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Orta Doğu Teknik Üniversitesi",
+  "puanTuru": "P93",
+  "min": 85,
+  "ust": 85,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Orta Doğu Teknik Üniversitesi",
+  "puanTuru": "P94",
+  "min": 85,
+  "ust": 85,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Eskişehir Teknik Üniversitesi",
   "puanTuru": "P93",
   "min": 85,
