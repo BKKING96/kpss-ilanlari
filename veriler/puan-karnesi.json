@@ -226,6 +226,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Bilim ve Teknoloji Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Bilim ve Teknoloji Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Hacettepe Üniversitesi",
   "puanTuru": "P3",
   "min": 70,
