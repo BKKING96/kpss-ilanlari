@@ -271,6 +271,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Emirdağ Belediyesi",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Hacettepe Üniversitesi",
   "puanTuru": "P3",
   "min": 70,
