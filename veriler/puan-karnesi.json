@@ -59,7 +59,7 @@
   "puanTuru": "P93",
   "min": 93,
   "ust": 93,
-  "ilan": 4,
+  "ilan": 3,
   "ogrenim": "Lisans"
  },
  {
@@ -95,7 +95,7 @@
   "puanTuru": "P93",
   "min": 85,
   "ust": 85,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -104,7 +104,7 @@
   "puanTuru": "P94",
   "min": 85,
   "ust": 85,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -159,24 +159,6 @@
   "min": 85,
   "ust": 85,
   "ilan": 2,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Recep Tayyip Erdoğan Üniversitesi",
-  "puanTuru": "P93",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Recep Tayyip Erdoğan Üniversitesi",
-  "puanTuru": "P94",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
   "ogrenim": "Ön lisans"
  },
  {
@@ -200,15 +182,6 @@
  {
   "yil": "2026",
   "kurum": "T.C. Zafer Kalkınma Ajansı",
-  "puanTuru": "P3",
-  "min": 80,
-  "ust": 80,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Afet ve Acil Durum Yönetimi Başkanlığı",
   "puanTuru": "P3",
   "min": 80,
   "ust": 80,
@@ -622,105 +595,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Marmara Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Tarsus Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Tarsus Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Bursa Teknik Üniversitesi",
-  "puanTuru": "P3",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Gebze Teknik Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Gebze Teknik Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Adalet Bakanlığı",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Adalet Bakanlığı",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "İş İlanları Afyonkarahisar Sağlık Bilimleri Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Tarih 30 Kasım 2026 Afet ve Acil Durum Yönetimi Başkanlığı",
   "puanTuru": "P3",
   "min": 70,
@@ -868,8 +742,8 @@
   "kurum": "Adalet Bakanlığı",
   "puanTuru": "P3",
   "min": 60,
-  "ust": 70,
-  "ilan": 2,
+  "ust": 60,
+  "ilan": 1,
   "ogrenim": "Ön lisans"
  },
  {
@@ -913,8 +787,8 @@
   "kurum": "İçişleri Bakanlığı",
   "puanTuru": "P3",
   "min": 60,
-  "ust": 70,
-  "ilan": 7,
+  "ust": 60,
+  "ilan": 5,
   "ogrenim": "Lisans"
  },
  {
@@ -922,8 +796,8 @@
   "kurum": "Marmara Üniversitesi",
   "puanTuru": "P94",
   "min": 60,
-  "ust": 70,
-  "ilan": 2,
+  "ust": 60,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -986,7 +860,7 @@
   "puanTuru": "P3",
   "min": 60,
   "ust": 60,
-  "ilan": 4,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -1031,7 +905,7 @@
   "puanTuru": "P93",
   "min": 60,
   "ust": 60,
-  "ilan": 4,
+  "ilan": 3,
   "ogrenim": "Lisans"
  },
  {
@@ -1058,7 +932,7 @@
   "puanTuru": "P94",
   "min": 60,
   "ust": 60,
-  "ilan": 3,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -1211,7 +1085,7 @@
   "puanTuru": "P3",
   "min": 50,
   "ust": 70,
-  "ilan": 3,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -1483,68 +1357,5 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Manisa Celal Bayar Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Manisa Celal Bayar Üniversitesi",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Çanakkale Onsekiz Mart Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Çanakkale Onsekiz Mart Üniversitesi",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Ana Sayfa İş İlanları Manisa Celal Bayar Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Kahramanmaraş Sütçü İmam Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Kahramanmaraş Sütçü İmam Üniversitesi",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
  }
 ]
