@@ -1263,7 +1263,7 @@
   "kpssSartli": true,
   "yontem": null,
   "kaynak": "Memur Alım İlanları",
-  "ozet": "ÖSYM KPSS-2026/2 Kamu Kurumlarına Tercih Alımı 2026 — Güvenlik Öğretmen KPSS Merkezi · son başvuru 2026-12-24. (Derleyen: Memur Alım İlanları)",
+  "ozet": "ÖSYM KPSS-2026/2 Kamu Kurumlarına Tercih Alımı 2026. (Derleyen: Memur Alım İlanları — şartlar kaynak sayfada)",
   "govdeMetni": "ÖSYM KPSS-2026/2 Kamu Kurumlarına Tercih Alımı 2026 İçeriğe geç memuralım ilanları Tüm İlanlar Son Günler İller Bölümler Taban Puanları Rehber Diğer Başvuru takvimi Mülakat soruları Sözleşmeli personel Akademik personel Sağlık personeli Sürekli işçi İstatistikler Haftanın özeti İlan ara… / Kanala Katıl 📱 Mobil uygulamamızı indir Telegram kanalı WhatsApp kanalı Tüm İlanlar Son Başvurusu Yaklaşanlar Sözleşmeli Personel Kadrolu Memur Akademik Personel Sürekli İşçi Geçici İşçi Uzman / Müfettiş Yardımcısı Sağlık Personeli Polis, Asker, Güvenlik Öğretmen KPSS Merkezi Yerleştirme Başvuru Takvimi Mülakat Soruları ve Kart Çek Taban ve Tavan Puanları KPSS Tercih Robotu İstatistikler İllere Göre İlanlar Bölümlere Göre İlanlar Başvuru Rehberleri Telegram Grupları Haftanın Özeti Kaydettiğim İlanlar Süresi Dolan İlanlar Koyu / açık tema İlan ara Esc Hızlı erişim ⏰ Son günler 📅 Başvuru takvimi 📊 Taban puanları KPSS şartsız Lise mezunu Önlisans Lisans Sağlık Akademik İşçi alımı İllere göre Ana sayfa › KPSS Merkezi Yerleştirme › Ölçme, Seçme ve Yerleştirme Merkezi… ÖS Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı ÖSYM KPSS-2026/2 Kamu Kurumlarına Tercih Alımı 2026 KPSS Merkezi Yerleştirme Yayım: 17 Aralık 2026 · Kaynak: ÖSYM · 60 görüntülenme Kadro İlanda belirtilen Son başvuru 24 Aralık 2026 saat 23:59 KPSS Var Sınav Sınav yok Kısaca bu ilan Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı (ÖSYM), KPSS-2026/2 kapsamında bazı kamu kurum ve kuruluşlarının kadro ve pozisyonlarına yerleştirme yapmak amacıyla adaylardan tercih almaya başlamıştır. Tercih işlemleri 17-24 Aralık 2026 tarihleri arasında ÖSYM AİS üzerinden elektronik ortamda gerçekleştirilecektir. Başvuru başlangıç tarihi: 17 Aralık 2026 saat 14:45 Son başvuru tarihi: 24 Aralık 2026 saat 23:59 Başvurular yalnızca ÖSYM AİS (https://ais.osym.gov.tr) üzerinden bireysel olarak yapılacaktır. Yerleştirme işlemleri KPSS-2026/2 Tercih Kılavuzu kurallarına göre yürütülecektir. Memur Alım İlanları analizi Bu bölüm resmî ilanda yer almaz; sitemizin ilan arşivinden hesaplanır. Kurumun alım sıklığı İlk ilan Arşivimizde bu kurumun son 12 ayda başka bir alım ilanı yok. Kurum sık ilan açmıyorsa bu fırsatı kaçırmamak önemli. Başvuru sü",
   "kadro": "Sözleşmeli Personel (4/B)",
   "kadroSlug": "sozlesmeli",
@@ -1281,7 +1281,7 @@
   ],
   "kpssTuruBiliniyor": false,
   "kalanGun": 7,
-  "arama": "ösym kpss-2026/2 kamu kurumlarına tercih alımı 2026 güvenlik öğretmen kpss merkezi memur sözleşmeli personel personel sözleşmeli personel memur memur alım ilanları sözleşmeli personel (4/b) kurumu belirsiz ön lisans ortaöğretim kpssli"
+  "arama": "ösym kpss-2026/2 kamu kurumlarına tercih alımı 2026 güvenlik öğretmen kpss merkezi memur sözleşmeli personel personel sözleşmeli personel memur memur alım ilanları sözleşmeli personel (4/b) kurumu belirsiz ön lisans ortaöğretim p93 p94 kpssli"
  },
  {
   "id": "kr-229dgx",
@@ -1337,7 +1337,7 @@
   ],
   "kpssTuruBiliniyor": false,
   "kalanGun": 7,
-  "arama": "pamukkale üniversitesi 24 sözleşmeli personel alımı 2026 pamukkale üniversitesi sözleşmeli personel personel denizli 4/b sözleşmeli personel sözleşmeli personel (4/b) üniversite lisans ön lisans ortaöğretim kpssli"
+  "arama": "pamukkale üniversitesi 24 sözleşmeli personel alımı 2026 pamukkale üniversitesi sözleşmeli personel personel denizli 4/b sözleşmeli personel sözleşmeli personel (4/b) üniversite lisans ön lisans ortaöğretim p3 p93 p94 kpssli"
  },
  {
   "id": "kr-1bnhei7",
@@ -1355,7 +1355,11 @@
   "kontenjan": 273,
   "puanTurleri": [],
   "minPuan": null,
-  "ogrenim": [],
+  "ogrenim": [
+   "Lisans",
+   "Ön lisans",
+   "Ortaöğretim"
+  ],
   "yayinda": true,
   "detayVar": true,
   "detayIstenen": true,
@@ -1380,7 +1384,7 @@
   "puanTurleriUC": [],
   "kpssTuruBiliniyor": false,
   "kalanGun": null,
-  "arama": "ege üniversitesi 273 sözleşmeli personel alımı 2026 ege üniversitesi sözleşmeli personel personel 4/b sözleşmeli personel sözleşmeli personel (4/b) üniversite kpss dışı kpss'siz"
+  "arama": "ege üniversitesi 273 sözleşmeli personel alımı 2026 ege üniversitesi sözleşmeli personel personel 4/b sözleşmeli personel sözleşmeli personel (4/b) üniversite lisans ön lisans ortaöğretim kpss dışı kpss'siz"
  },
  {
   "id": "kr-pmchmt",
@@ -1434,7 +1438,7 @@
   ],
   "kpssTuruBiliniyor": false,
   "kalanGun": 7,
-  "arama": "sağlık bakanlığı hudut ve sahiller tekniker ve sağlık memuru alımı 2026 sağlık bakanlığı tekniker memur tekniker memur kpss-b (merkezi olmayan alımlar) teknik personel kurumu belirsiz ön lisans ortaöğretim kpssli"
+  "arama": "sağlık bakanlığı hudut ve sahiller tekniker ve sağlık memuru alımı 2026 sağlık bakanlığı tekniker memur tekniker memur kpss-b (merkezi olmayan alımlar) teknik personel kurumu belirsiz ön lisans ortaöğretim p93 p94 kpssli"
  },
  {
   "id": "87262",
