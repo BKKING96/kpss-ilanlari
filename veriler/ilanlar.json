@@ -1341,16 +1341,16 @@
  },
  {
   "id": "kr-1bnhei7",
-  "url": "https://memuralimilanlari.com/ilan/ege-universitesi-273-sozlesmeli-personel-alimi-2026",
+  "url": "https://ais.osym.gov.tr\\u003C/a\\u003E",
   "ozetUrl": "https://memuralimilanlari.com/ilan/ege-universitesi-273-sozlesmeli-personel-alimi-2026",
   "baslik": "Ege Üniversitesi 273 Sözleşmeli Personel Alımı 2026",
   "tarih": "2026-12-17",
-  "tarihBilinmiyor": true,
+  "tarihBilinmiyor": false,
   "kategori": "4/B Sözleşmeli Personel",
   "kategoriSlug": "4b-ilanlari",
   "kaynakSlug": "memur-alim-ilanlari",
   "kurum": "Ege Üniversitesi",
-  "sonBasvuru": null,
+  "sonBasvuru": "2026-12-24",
   "baslangic": null,
   "kontenjan": 273,
   "puanTurleri": [],
@@ -1364,27 +1364,36 @@
   "detayVar": true,
   "detayIstenen": true,
   "eklendi": "2026-12-17",
-  "iller": [],
+  "iller": [
+   "İzmir"
+  ],
   "unvanlar": [
    "Sözleşmeli Personel",
    "personel"
   ],
-  "kpssSartli": false,
+  "kpssSartli": true,
   "yontem": null,
   "kaynak": "Memur Alım İlanları",
-  "ozet": "Ege Üniversitesi 273 Sözleşmeli Personel Alımı 2026. (Derleyen: Memur Alım İlanları — şartlar kaynak sayfada)",
-  "govdeMetni": "",
+  "ozet": "Ege Üniversitesi 273 Sözleşmeli Personel Alımı 2026 — Ege Üniversitesi · son başvuru 2026-12-24. (Derleyen: Memur Alım İlanları)",
+  "govdeMetni": "Ege Üniversitesi 273 Sözleşmeli Personel Alımı 2026 İçeriğe geç memuralım ilanları Tüm İlanlar Son Günler İller Bölümler Taban Puanları Rehber Diğer Başvuru takvimi Mülakat soruları Sözleşmeli personel Akademik personel Sağlık personeli Sürekli işçi İstatistikler Haftanın özeti İlan ara… / Kanala Katıl 📱 Mobil uygulamamızı indir Telegram kanalı WhatsApp kanalı Tüm İlanlar Son Başvurusu Yaklaşanlar Sözleşmeli Personel Kadrolu Memur Akademik Personel Sürekli İşçi Geçici İşçi Uzman / Müfettiş Yardımcısı Sağlık Personeli Polis, Asker, Güvenlik Öğretmen KPSS Merkezi Yerleştirme Başvuru Takvimi Mülakat Soruları ve Kart Çek Taban ve Tavan Puanları KPSS Tercih Robotu İstatistikler İllere Göre İlanlar Bölümlere Göre İlanlar Başvuru Rehberleri Telegram Grupları Haftanın Özeti Kaydettiğim İlanlar Süresi Dolan İlanlar Koyu / açık tema İlan ara Esc Hızlı erişim ⏰ Son günler 📅 Başvuru takvimi 📊 Taban puanları KPSS şartsız Lise mezunu Önlisans Lisans Sağlık Akademik İşçi alımı İllere göre Ana sayfa › KPSS Merkezi Yerleştirme › Ege Üniversitesi Rektörlüğü EÜ Ege Üniversitesi Rektörlüğü Ege Üniversitesi 273 Sözleşmeli Personel Alımı 2026 KPSS Merkezi Yerleştirme Yayım: 17 Aralık 2026 · Kaynak: SBB Kamu İlan · 369 görüntülenme Kadro 273 kişi Son başvuru 24 Aralık 2026 KPSS Var Sınav Sınav yok Kısaca bu ilan Ege Üniversitesi bünyesindeki sözleşmeli personel pozisyonlarına, 657 sayılı Devlet Memurları Kanunu nun 4/B maddesi kapsamında KPSS-2026/2 merkezi yerleştirmesi ile 273 personel alınacaktır. Tercih başvuruları 17-24 Aralık 2026 tarihleri arasında ÖSYM AİS üzerinden yapılacaktır. Alımlar 657 sayılı Kanun un 4/B maddesi kapsamında ÖSYM tarafından merkezi yerleştirme ile yapılacaktır. Tercih işlemleri 17 Aralık 2026 saat 14.45 te başlayıp 24 Aralık 2026 saat 23.59 da sona erecektir. Başvurular yalnızca https://ais.osym.gov.tr adresi üzerinden aday şifresi ve T.C. Kimlik Numarası ile yapılabilir. Posta yoluyla veya elden verilen tercih listeleri kabul edilmeyecektir. Mülakat veya yazılı/sözlü sınav yapılmayacak, yerleştirme doğrudan KPSS puanı ve tercih esaslarına göre yapılacaktır. Memur Alım İlanları analizi Bu bölüm resmî ilanda yer almaz; sitemizin ilan arşivinden hesaplan",
   "kadro": "Sözleşmeli Personel (4/B)",
   "kadroSlug": "sozlesmeli",
   "kurumTuru": "Üniversite",
   "kurumTuruSlug": "universite",
-  "aciliyet": null,
-  "durum": "belirsiz",
-  "puanSinifi": "kpss-disi",
-  "puanTurleriUC": [],
+  "aciliyet": {
+   "seviye": "hafta",
+   "yazi": "7 gün kaldı"
+  },
+  "durum": "acik",
+  "puanSinifi": "kpssli",
+  "puanTurleriUC": [
+   "P3",
+   "P93",
+   "P94"
+  ],
   "kpssTuruBiliniyor": false,
-  "kalanGun": null,
-  "arama": "ege üniversitesi 273 sözleşmeli personel alımı 2026 ege üniversitesi sözleşmeli personel personel 4/b sözleşmeli personel sözleşmeli personel (4/b) üniversite lisans ön lisans ortaöğretim kpss dışı kpss'siz"
+  "kalanGun": 7,
+  "arama": "ege üniversitesi 273 sözleşmeli personel alımı 2026 ege üniversitesi sözleşmeli personel personel izmir 4/b sözleşmeli personel sözleşmeli personel (4/b) üniversite lisans ön lisans ortaöğretim kpssli"
  },
  {
   "id": "kr-pmchmt",
@@ -1439,6 +1448,61 @@
   "kpssTuruBiliniyor": false,
   "kalanGun": 7,
   "arama": "sağlık bakanlığı hudut ve sahiller tekniker ve sağlık memuru alımı 2026 sağlık bakanlığı tekniker memur tekniker memur kpss-b (merkezi olmayan alımlar) teknik personel kurumu belirsiz ön lisans ortaöğretim p93 p94 kpssli"
+ },
+ {
+  "id": "wp-ecdexp",
+  "url": "https://kariyerbankasi.net/kadikoy-belediyesi-31-memur-alimi-yapacak/",
+  "ozetUrl": "https://kariyerbankasi.net/kadikoy-belediyesi-31-memur-alimi-yapacak/",
+  "baslik": "Kadıköy Belediyesi 31 Memur Alımı Yapacak",
+  "tarih": "2026-12-17",
+  "kategori": "Askeri / Güvenlik",
+  "kategoriSlug": "askeri-ilanlar",
+  "kaynakSlug": "kariyer-bankasi",
+  "kurum": "Kadıköy Belediyesi",
+  "sonBasvuru": null,
+  "baslangic": null,
+  "kontenjan": 31,
+  "puanTurleri": [
+   "P94",
+   "P3"
+  ],
+  "minPuan": 65,
+  "ogrenim": [
+   "Lisans",
+   "Ön lisans",
+   "Ortaöğretim"
+  ],
+  "yayinda": true,
+  "detayVar": true,
+  "eklendi": "2026-12-17",
+  "iller": [
+   "İstanbul"
+  ],
+  "unvanlar": [
+   "Memur",
+   "zabıta",
+   "memur",
+   "Zabıta"
+  ],
+  "kpssSartli": true,
+  "yontem": null,
+  "kaynak": "Kariyer Bankası",
+  "ozet": "Kadıköy Belediyesi 31 Memur Alımı Yapacak. (Derleyen: Kariyer Bankası)",
+  "govdeMetni": "Kadıköy Belediyesi lise, ön lisans ve lisans mezunu 31 zabıta memuru alacak. Başvurular 15 Mart 2027&#8217;de başlayacak. Kadıköy Belediyesi 31 zabıta memuru alımı ilanı yayımlandı İstanbul Kadıköy Belediye Başkanlığı, bünyesinde istihdam edilmek üzere 31 zabıta memuru alımı ilanı yayımladı. 657 sayılı Devlet Memurları Kanunu ve Belediye Zabıta Yönetmeliği kapsamında gerçekleştirilecek alımlarda lise, ön lisans ve lisans mezunu adaylara başvuru hakkı tanındı. Adayların 2026 KPSS&#8217;den ilgili puan türünde en az 65 puan almış olmaları gerekiyor. Toplam 31 kişilik kontenjanın 25&#8217;i erkek, 6&#8217;sı kadın adaylara ayrıldı. Kadıköy Belediyesi 31 zabıta memuru alımı kontenjanları Mezuniyet Erkek Kadın Toplam Lise 9 2 11 Ön lisans 8 2 10 Lisans 8 2 10 TOPLAM 25 6 31 KPSS puan türleri ve ehliyet şartları Mezuniyet Cinsiyet Kontenjan KPSS Taban puan Ehliyet Lise Erkek 9 P94 65 B Lise Kadın 2 P94 65 B Ön lisans Erkek 8 P93 65 A2 Ön lisans Kadın 2 P93 65 B Lisans Erkek 8 P3 65 B Lisans Kadın 2 P3 65 B TOPLAM 31 Alımlar Genel İdare Hizmetleri (GİH) sınıfında 8, 9 ve 10&#8217;uncu dereceli memur kadrolarına yapılacak. Kadıköy Belediyesi zabıta memuru alımı genel başvuru şartları Türkiye Cumhuriyeti vatandaşı olmak. Kamu haklarından mahrum bulunmamak. 657 sayılı Devlet Memurları Kanunu&#8217;nun 48&#8217;inci maddesinde belirtilen suçlardan mahkûm olmamak. Erkek adaylar için askerlik hizmetini tamamlamış, erteletmiş veya askerlikle ilişiği bulunmamak ya da yedek sınıfa geçirilmiş olmak. Görevini sürekli yapmasına engel olabilecek akıl hastalığı bulunmamak. İlan edilen kadrolara ilişkin diğer başvuru şartlarını taşımak. Kadıköy Belediyesi zabıta memuru alımı özel başvuru şartları 2026 KPSS&#8217;den ilgili puan türünde en az 65 puan almak. Sınav tarihinde 30 yaşını doldurmamış olmak. Erkeklerde en az 167 santimetre boyunda olmak. Kadınlarda en az 160 santimetre boyunda olmak. Boyun bir metreden fazla olan kısmı ile kilo arasında artı veya eksi 10 kilogramdan fazla fark bulunmamak. Başvurulacak kadroya göre en az A2 veya B sınıfı sürücü belgesine sahip olmak. İlgili mezuniyet şartını karşılamak. Boy ve kilo ölçümleri başvuru sırasında belediye tarafından gerçekleştiri",
+  "kadro": "Memur / Büro Personeli",
+  "kadroSlug": "memur",
+  "kurumTuru": "Belediye / Mahalli İdare",
+  "kurumTuruSlug": "belediye",
+  "aciliyet": null,
+  "durum": "belirsiz",
+  "puanSinifi": "kpssli",
+  "puanTurleriUC": [
+   "P3",
+   "P94"
+  ],
+  "kpssTuruBiliniyor": true,
+  "kalanGun": null,
+  "arama": "kadıköy belediyesi 31 memur alımı yapacak kadıköy belediyesi memur zabıta memur zabıta istanbul askeri / güvenlik memur / büro personeli belediye / mahalli idare p94 p3 lisans ön lisans ortaöğretim kpssli"
  },
  {
   "id": "87262",

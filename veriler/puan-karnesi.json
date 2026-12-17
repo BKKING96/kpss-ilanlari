@@ -748,6 +748,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Kadıköy Belediyesi",
+  "puanTuru": "P3",
+  "min": 65,
+  "ust": 65,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kadıköy Belediyesi",
+  "puanTuru": "P94",
+  "min": 65,
+  "ust": 65,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Karadeniz Teknik Üniversitesi",
   "puanTuru": "P93",
   "min": 65,
