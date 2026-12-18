@@ -46330,7 +46330,7 @@
   "yayinda": true,
   "detayVar": true,
   "eklendi": "2026-11-26",
-  "sonBasvuru": null,
+  "sonBasvuru": "2026-12-18",
   "baslangic": null,
   "puanTurleri": [
    "P3",
@@ -46367,8 +46367,11 @@
   "kadroSlug": "sozlesmeli",
   "kurumTuru": "Kurumu belirsiz",
   "kurumTuruSlug": "belirsiz",
-  "aciliyet": null,
-  "durum": "belirsiz",
+  "aciliyet": {
+   "seviye": "bugun",
+   "yazi": "Bugün son gün"
+  },
+  "durum": "acik",
   "puanSinifi": "kpssli",
   "puanTurleriUC": [
    "P3",
@@ -46376,7 +46379,7 @@
    "P94"
   ],
   "kpssTuruBiliniyor": true,
-  "kalanGun": null,
+  "kalanGun": 0,
   "ozet": "İçişleri Bakanlığı 1.170 sözleşmeli personel alacak. Son ödeme tarihi 11 Aralık 2026",
   "arama": "içişleri bakanlığı 1.170 sözleşmeli personel alacak içişleri bakanlığı sözleşmeli personel personel memur sözleşmeli personel personel uzman adana aksaray amasya ankara antalya 4/b sözleşmeli personel sözleşmeli personel (4/b) kurumu belirsiz p3 p93 p94 lisans ön lisans ortaöğretim p3 p93 p94 kpssli"
  },
