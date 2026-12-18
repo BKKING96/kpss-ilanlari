@@ -10,15 +10,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Giriş yap Ana Sayfa İş İlanları Ondokuz Mayıs Üniversitesi",
-  "puanTuru": "P94",
-  "min": 100,
-  "ust": 100,
-  "ilan": 2,
-  "ogrenim": "Ortaöğretim"
- },
- {
-  "yil": "2026",
   "kurum": "Hakimler ve Savcılar Kurulu",
   "puanTuru": "P3",
   "min": 94,
@@ -176,7 +167,7 @@
   "puanTuru": "P93",
   "min": 85,
   "ust": 85,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Ön lisans"
  },
  {
@@ -185,7 +176,7 @@
   "puanTuru": "P94",
   "min": 85,
   "ust": 85,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Ön lisans"
  },
  {
@@ -205,15 +196,6 @@
   "ust": 80,
   "ilan": 1,
   "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "T.C. Zafer Kalkınma Ajansı",
-  "puanTuru": "P3",
-  "min": 80,
-  "ust": 80,
-  "ilan": 1,
-  "ogrenim": "Lisans"
  },
  {
   "yil": "2026",
@@ -383,7 +365,7 @@
   "puanTuru": "P93",
   "min": 70,
   "ust": 70,
-  "ilan": 6,
+  "ilan": 4,
   "ogrenim": "Ön lisans"
  },
  {
@@ -392,7 +374,7 @@
   "puanTuru": "P94",
   "min": 70,
   "ust": 70,
-  "ilan": 5,
+  "ilan": 4,
   "ogrenim": "Ortaöğretim"
  },
  {
@@ -579,51 +561,6 @@
   "yil": "2026",
   "kurum": "Savcılar Kurulu",
   "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Avrupa Birliği Başkanlığı",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Avrupa Birliği Başkanlığı",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Dışişleri Bakanlığı",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Dışişleri Bakanlığı",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Karşıyaka Belediyesi",
-  "puanTuru": "P3",
   "min": 70,
   "ust": 70,
   "ilan": 1,
@@ -961,33 +898,6 @@
   "ust": 70,
   "ilan": 2,
   "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Elazığ İl Özel İdaresi",
-  "puanTuru": "P3",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Çalışma şekli Tam zamanlı Resmi belgeyi gör PRO Kurumu",
-  "puanTuru": "P3",
-  "min": 60,
-  "ust": 60,
-  "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Emniyet Genel Müdürlüğü",
-  "puanTuru": "P94",
-  "min": 60,
-  "ust": 100,
-  "ilan": 4,
-  "ogrenim": "Ortaöğretim"
  },
  {
   "yil": "2026",
@@ -1384,14 +1294,5 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Uşak Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
  }
 ]
