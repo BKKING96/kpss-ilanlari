@@ -190,24 +190,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
-  "puanTuru": "P93",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
-  "puanTuru": "P94",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Hazine ve Maliye Bakanlığı",
   "puanTuru": "P3",
   "min": 80,
@@ -392,7 +374,7 @@
   "puanTuru": "P93",
   "min": 70,
   "ust": 70,
-  "ilan": 4,
+  "ilan": 3,
   "ogrenim": "Ön lisans"
  },
  {
@@ -401,7 +383,7 @@
   "puanTuru": "P94",
   "min": 70,
   "ust": 70,
-  "ilan": 4,
+  "ilan": 3,
   "ogrenim": "Ortaöğretim"
  },
  {
