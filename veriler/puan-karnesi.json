@@ -10,6 +10,33 @@
  },
  {
   "yil": "2026",
+  "kurum": "Aile Bakanlığı",
+  "puanTuru": "P3",
+  "min": 94,
+  "ust": 94,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Aile Bakanlığı",
+  "puanTuru": "P93",
+  "min": 94,
+  "ust": 94,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Aile Bakanlığı",
+  "puanTuru": "P94",
+  "min": 94,
+  "ust": 94,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Hakimler ve Savcılar Kurulu",
   "puanTuru": "P3",
   "min": 94,
