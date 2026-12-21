@@ -68,7 +68,7 @@
   "puanTuru": "P94",
   "min": 94,
   "ust": 94,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Ortaöğretim"
  },
  {
@@ -523,62 +523,8 @@
  },
  {
   "yil": "2026",
-  "kurum": "Kütahya Sağlık Bilimleri Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Kütahya Sağlık Bilimleri Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Bartın Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Bartın Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Savcılar Kurulu",
   "puanTuru": "P3",
-  "min": 70,
-  "ust": 70,
-  "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Savcılar Kurulu",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Savcılar Kurulu",
-  "puanTuru": "P94",
   "min": 70,
   "ust": 70,
   "ilan": 1,
@@ -673,24 +619,6 @@
   "ust": 65,
   "ilan": 1,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "İstiklal Bilim ve Teknoloji Üniversitesi",
-  "puanTuru": "P93",
-  "min": 65,
-  "ust": 65,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "İstiklal Bilim ve Teknoloji Üniversitesi",
-  "puanTuru": "P94",
-  "min": 65,
-  "ust": 65,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
@@ -931,8 +859,8 @@
   "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
   "puanTuru": "P93",
   "min": 60,
-  "ust": 70,
-  "ilan": 2,
+  "ust": 60,
+  "ilan": 1,
   "ogrenim": "Ön lisans"
  },
  {
@@ -940,8 +868,8 @@
   "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
   "puanTuru": "P94",
   "min": 60,
-  "ust": 70,
-  "ilan": 2,
+  "ust": 60,
+  "ilan": 1,
   "ogrenim": "Ön lisans"
  },
  {
@@ -1041,24 +969,6 @@
   "min": 55,
   "ust": 55,
   "ilan": 2,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Ankara Müzik ve Güzel Sanatlar Üniversitesi",
-  "puanTuru": "P93",
-  "min": 55,
-  "ust": 55,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Ankara Müzik ve Güzel Sanatlar Üniversitesi",
-  "puanTuru": "P94",
-  "min": 55,
-  "ust": 55,
-  "ilan": 1,
   "ogrenim": "Ön lisans"
  },
  {
@@ -1303,41 +1213,5 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Ordu Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Ordu Üniversitesi",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Kütahya Dumlupınar Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Kütahya Dumlupınar Üniversitesi",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
  }
 ]
