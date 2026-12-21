@@ -73,6 +73,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Kıyı Emniyeti Genel Müdürlüğü",
+  "puanTuru": "P93",
+  "min": 93,
+  "ust": 93,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Tapu ve Kadastro Genel Müdürlüğü",
   "puanTuru": "P3",
   "min": 93,
@@ -230,6 +239,15 @@
   "puanTuru": "P3",
   "min": 75,
   "ust": 75,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Trabzon Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
   "ilan": 1,
   "ogrenim": "Lisans"
  },
@@ -694,6 +712,51 @@
  },
  {
   "yil": "2026",
+  "kurum": "Genel",
+  "puanTuru": "P3",
+  "min": 60,
+  "ust": 60,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Genel",
+  "puanTuru": "P93",
+  "min": 60,
+  "ust": 60,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kıyı Emniyeti Genel Müdürlüğü",
+  "puanTuru": "P3",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ana Sayfa İş İlanları Devlet Tiyatroları Genel Müdürlüğü",
+  "puanTuru": "P93",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ana Sayfa İş İlanları Devlet Tiyatroları Genel Müdürlüğü",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Konya Büyükşehir Belediyesi",
   "puanTuru": "P3",
   "min": 60,
@@ -736,24 +799,6 @@
   "ust": 60,
   "ilan": 1,
   "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Genel",
-  "puanTuru": "P3",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Genel",
-  "puanTuru": "P93",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
-  "ogrenim": "Lisans"
  },
  {
   "yil": "2026",
