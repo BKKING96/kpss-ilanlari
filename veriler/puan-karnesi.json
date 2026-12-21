@@ -136,6 +136,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Eskişehir Teknik Üniversitesi",
+  "puanTuru": "P93",
+  "min": 85,
+  "ust": 85,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Eskişehir Teknik Üniversitesi",
+  "puanTuru": "P94",
+  "min": 85,
+  "ust": 85,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Boğaziçi Üniversitesi",
   "puanTuru": "P93",
   "min": 85,
@@ -164,24 +182,6 @@
  {
   "yil": "2026",
   "kurum": "Orta Doğu Teknik Üniversitesi",
-  "puanTuru": "P94",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Eskişehir Teknik Üniversitesi",
-  "puanTuru": "P93",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Eskişehir Teknik Üniversitesi",
   "puanTuru": "P94",
   "min": 85,
   "ust": 85,
@@ -988,6 +988,24 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Siirt Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Siirt Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
