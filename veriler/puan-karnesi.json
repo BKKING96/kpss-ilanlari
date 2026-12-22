@@ -118,15 +118,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "İçişleri Bakanlığı",
-  "puanTuru": "P94",
-  "min": 93,
-  "ust": 93,
-  "ilan": 3,
-  "ogrenim": null
- },
- {
-  "yil": "2026",
   "kurum": "Muğla İli Ula Belediyesi",
   "puanTuru": "P93",
   "min": 93,
@@ -461,7 +452,7 @@
  {
   "yil": "2026",
   "kurum": "Ana Sayfa İş İlanları Ankara Hacı Bayram Veli Üniversitesi",
-  "puanTuru": "P3",
+  "puanTuru": "P93",
   "min": 70,
   "ust": 70,
   "ilan": 1,
@@ -525,6 +516,24 @@
   "yil": "2026",
   "kurum": "Savcılar Kurulu",
   "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Savcılar Kurulu",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Savcılar Kurulu",
+  "puanTuru": "P94",
   "min": 70,
   "ust": 70,
   "ilan": 1,
@@ -725,7 +734,7 @@
   "puanTuru": "P93",
   "min": 60,
   "ust": 60,
-  "ilan": 3,
+  "ilan": 4,
   "ogrenim": "Lisans"
  },
  {
@@ -776,7 +785,7 @@
  {
   "yil": "2026",
   "kurum": "Munzur Üniversitesi",
-  "puanTuru": "P93",
+  "puanTuru": "P94",
   "min": 60,
   "ust": 60,
   "ilan": 1,
@@ -785,7 +794,7 @@
  {
   "yil": "2026",
   "kurum": "Munzur Üniversitesi",
-  "puanTuru": "P94",
+  "puanTuru": "P93",
   "min": 60,
   "ust": 60,
   "ilan": 1,
@@ -824,7 +833,7 @@
   "puanTuru": "P93",
   "min": 60,
   "ust": 60,
-  "ilan": 1,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -871,6 +880,15 @@
   "ust": 60,
   "ilan": 1,
   "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "İçişleri Bakanlığı",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 60,
+  "ilan": 2,
+  "ogrenim": "Lisans"
  },
  {
   "yil": "2026",
@@ -1114,15 +1132,6 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Eğitim Bakanlığı",
-  "puanTuru": "P3",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Ortaöğretim"
  },
  {
   "yil": "2026",
