@@ -604,6 +604,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Balıkesir Üniversitesi",
+  "puanTuru": "P93",
+  "min": 60,
+  "ust": 60,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Devlet Tiyatroları Genel Müdürlüğü",
   "puanTuru": "P93",
   "min": 60,
@@ -907,15 +916,6 @@
   "ust": 60,
   "ilan": 1,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Balıkesir Üniversitesi",
-  "puanTuru": "P93",
-  "min": 55,
-  "ust": 55,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
