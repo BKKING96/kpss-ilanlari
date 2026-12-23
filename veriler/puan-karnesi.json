@@ -199,6 +199,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Pazar Belediyesi",
+  "puanTuru": "P3",
+  "min": 80,
+  "ust": 80,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Hazine ve Maliye Bakanlığı",
   "puanTuru": "P3",
   "min": 80,
@@ -254,6 +263,15 @@
  {
   "yil": "2026",
   "kurum": "Tekirdağ Büyükşehir Belediyesi",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Pazar Belediye Başkanlığı",
   "puanTuru": "P3",
   "min": 70,
   "ust": 70,
