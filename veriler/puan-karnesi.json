@@ -10,6 +10,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Seçme ve Yerleştirme Merkezi",
+  "puanTuru": "P94",
+  "min": 94,
+  "ust": 94,
+  "ilan": 1,
+  "ogrenim": "Ortaöğretim"
+ },
+ {
+  "yil": "2026",
   "kurum": "Aile Bakanlığı",
   "puanTuru": "P3",
   "min": 94,
