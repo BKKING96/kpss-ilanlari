@@ -136,15 +136,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Muğla İli Ula Belediyesi",
-  "puanTuru": "P93",
-  "min": 93,
-  "ust": 93,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Eskişehir Teknik Üniversitesi",
   "puanTuru": "P93",
   "min": 85,
@@ -523,15 +514,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Yalova Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Türk-Alman Üniversitesi",
   "puanTuru": "P3",
   "min": 70,
@@ -883,24 +865,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
-  "puanTuru": "P93",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
-  "puanTuru": "P94",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Türkiye Su Enstitüsü Başkanlığı",
   "puanTuru": "P3",
   "min": 60,
@@ -1222,32 +1186,5 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Çukurova Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 2,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Yalova Üniversitesi",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Çukurova Üniversitesi",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
  }
 ]
