@@ -973,6 +973,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Siirt Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Ağrı İbrahim Çeçen Üniversitesi",
   "puanTuru": "P93",
   "min": 50,
@@ -988,15 +997,6 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Siirt Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
