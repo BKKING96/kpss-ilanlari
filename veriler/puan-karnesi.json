@@ -460,24 +460,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Asarcık Belediye Başkanlığı",
-  "puanTuru": "P3",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Ana Sayfa İş İlanları Bandırma Onyedi Eylül Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Adli Tıp Kurumu",
   "puanTuru": "P3",
   "min": 70,
@@ -502,33 +484,6 @@
   "ust": 70,
   "ilan": 2,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Ana Sayfa İş İlanları Ankara Hacı Bayram Veli Üniversitesi",
-  "puanTuru": "P3",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Mersin Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Mersin Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
@@ -955,15 +910,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Doğanyol Belediye Başkanlığı",
-  "puanTuru": "P3",
-  "min": 55,
-  "ust": 55,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Siirt Üniversitesi",
   "puanTuru": "P93",
   "min": 50,
@@ -1172,42 +1118,6 @@
  {
   "yil": "2026",
   "kurum": "Parklar Genel Müdürlüğü",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "İstanbul Medeniyet Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "İstanbul Medeniyet Üniversitesi",
   "puanTuru": "P94",
   "min": 50,
   "ust": 50,
