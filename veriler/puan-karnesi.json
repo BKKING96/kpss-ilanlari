@@ -244,6 +244,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Şehircilik ve İklim Değişikliği Bakanlığı",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Tekirdağ Büyükşehir Belediyesi",
   "puanTuru": "P3",
   "min": 70,
