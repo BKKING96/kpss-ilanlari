@@ -235,6 +235,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Akseki Belediye Başkanlığı",
+  "puanTuru": "P3",
+  "min": 75,
+  "ust": 75,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Mudurnu Belediye Başkanlığı",
+  "puanTuru": "P3",
+  "min": 75,
+  "ust": 75,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Yükseköğretim Kalite Kurulu Başkanlığı",
   "puanTuru": "P3",
   "min": 75,
