@@ -100,15 +100,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Güvenlik Öğretmen KPSS Merkezi",
-  "puanTuru": "P93",
-  "min": 93,
-  "ust": 93,
-  "ilan": 3,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "TPAO Batman Bölge Müdürlüğü",
   "puanTuru": "P93",
   "min": 93,
@@ -145,24 +136,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Boğaziçi Üniversitesi",
-  "puanTuru": "P93",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Boğaziçi Üniversitesi",
-  "puanTuru": "P94",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Orta Doğu Teknik Üniversitesi",
   "puanTuru": "P93",
   "min": 85,
@@ -178,6 +151,24 @@
   "ust": 85,
   "ilan": 1,
   "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Boğaziçi Üniversitesi",
+  "puanTuru": "P93",
+  "min": 80,
+  "ust": 85,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Boğaziçi Üniversitesi",
+  "puanTuru": "P94",
+  "min": 80,
+  "ust": 85,
+  "ilan": 2,
+  "ogrenim": "Lisans"
  },
  {
   "yil": "2026",
@@ -259,6 +250,51 @@
   "ust": 75,
   "ilan": 1,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Güvenlik Öğretmen KPSS Merkezi",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Güvenlik Öğretmen KPSS Merkezi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 93,
+  "ilan": 4,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Şırnak Üniversitesi",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Şırnak Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Şırnak Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
