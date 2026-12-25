@@ -316,6 +316,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "İş İlanları Devlet Hava Meydanları İşletmesi Genel Müdürlüğü",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Şehircilik ve İklim Değişikliği Bakanlığı",
   "puanTuru": "P3",
   "min": 70,
