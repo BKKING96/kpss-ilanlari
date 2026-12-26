@@ -640,6 +640,33 @@
  },
  {
   "yil": "2026",
+  "kurum": "Kültür Bakanlığı",
+  "puanTuru": "P3",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kültür Bakanlığı",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kültür Bakanlığı",
+  "puanTuru": "P93",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Samsun Üniversitesi",
   "puanTuru": "P93",
   "min": 60,
