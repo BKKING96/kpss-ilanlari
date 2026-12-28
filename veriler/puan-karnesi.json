@@ -604,6 +604,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Gebze Teknik Üniversitesi",
+  "puanTuru": "P93",
+  "min": 65,
+  "ust": 65,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Gebze Teknik Üniversitesi",
+  "puanTuru": "P94",
+  "min": 65,
+  "ust": 65,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Kadıköy Belediyesi",
   "puanTuru": "P3",
   "min": 65,
@@ -644,6 +662,15 @@
   "puanTuru": "P3",
   "min": 65,
   "ust": 65,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Gebze Teknik Üniversitesi",
+  "puanTuru": "P3",
+  "min": 60,
+  "ust": 60,
   "ilan": 1,
   "ogrenim": "Lisans"
  },
@@ -979,6 +1006,24 @@
   "ust": 60,
   "ilan": 1,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Mersin Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Mersin Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
