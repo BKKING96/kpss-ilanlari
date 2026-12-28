@@ -685,6 +685,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Devlet Tiyatroları Genel Müdürlüğü",
+  "puanTuru": "P93",
+  "min": 60,
+  "ust": 60,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Devlet Tiyatroları Genel Müdürlüğü",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 60,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Kültür Bakanlığı",
   "puanTuru": "P3",
   "min": 60,
@@ -726,24 +744,6 @@
   "min": 60,
   "ust": 60,
   "ilan": 2,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Devlet Tiyatroları Genel Müdürlüğü",
-  "puanTuru": "P93",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Devlet Tiyatroları Genel Müdürlüğü",
-  "puanTuru": "P94",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
   "ogrenim": "Ön lisans"
  },
  {
