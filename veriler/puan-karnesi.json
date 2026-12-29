@@ -370,6 +370,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "İş İlanları Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Türk-Alman Üniversitesi",
   "puanTuru": "P93",
   "min": 70,
@@ -1156,8 +1165,8 @@
   "kurum": "Ege Üniversitesi",
   "puanTuru": "P93",
   "min": 50,
-  "ust": 50,
-  "ilan": 1,
+  "ust": 70,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
