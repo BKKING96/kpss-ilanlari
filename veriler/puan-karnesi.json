@@ -194,7 +194,7 @@
   "puanTuru": "P93",
   "min": 85,
   "ust": 85,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -203,7 +203,7 @@
   "puanTuru": "P94",
   "min": 85,
   "ust": 85,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -631,15 +631,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Gelir İdaresi Başkanlığı",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 3,
-  "ogrenim": "Ortaöğretim"
- },
- {
-  "yil": "2026",
   "kurum": "Giriş yap Ana Sayfa İş İlanları Safranbolu Belediye Başkanlığı",
   "puanTuru": "P3",
   "min": 70,
@@ -655,6 +646,15 @@
   "ust": 70,
   "ilan": 1,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Gelir İdaresi Başkanlığı",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Ortaöğretim"
  },
  {
   "yil": "2026",
@@ -1036,15 +1036,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Sivas Bilim ve Teknoloji Üniversitesi",
-  "puanTuru": "P94",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Kültür ve Turizm Bakanlığı",
   "puanTuru": "P94",
   "min": 60,
@@ -1366,23 +1357,5 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Ortaöğretim"
- },
- {
-  "yil": "2026",
-  "kurum": "Bursa Teknik Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Bursa Teknik Üniversitesi",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
  }
 ]
