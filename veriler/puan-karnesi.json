@@ -10,6 +10,33 @@
  },
  {
   "yil": "2026",
+  "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+  "puanTuru": "P3",
+  "min": 94,
+  "ust": 94,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+  "puanTuru": "P93",
+  "min": 94,
+  "ust": 94,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+  "puanTuru": "P94",
+  "min": 94,
+  "ust": 94,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Seçme ve Yerleştirme Merkezi",
   "puanTuru": "P94",
   "min": 94,
@@ -291,6 +318,24 @@
   "yil": "2026",
   "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
   "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Milli Saraylar İdaresi Başkanlığı",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ana Sayfa İş İlanları Recep Tayyip Erdoğan Üniversitesi",
+  "puanTuru": "P3",
   "min": 70,
   "ust": 70,
   "ilan": 1,
