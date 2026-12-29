@@ -343,6 +343,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Recep Tayyip Erdoğan Üniversitesi",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Türk-Alman Üniversitesi",
   "puanTuru": "P93",
   "min": 70,
