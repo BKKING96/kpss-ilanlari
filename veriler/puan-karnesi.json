@@ -172,6 +172,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Eskişehir Teknik Üniversitesi",
+  "puanTuru": "P93",
+  "min": 85,
+  "ust": 85,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Eskişehir Teknik Üniversitesi",
+  "puanTuru": "P94",
+  "min": 85,
+  "ust": 85,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Recep Tayyip Erdoğan Üniversitesi",
   "puanTuru": "P93",
   "min": 85,
@@ -187,24 +205,6 @@
   "ust": 85,
   "ilan": 1,
   "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Eskişehir Teknik Üniversitesi",
-  "puanTuru": "P93",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Eskişehir Teknik Üniversitesi",
-  "puanTuru": "P94",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Lisans"
  },
  {
   "yil": "2026",
@@ -320,6 +320,24 @@
   "puanTuru": "P3",
   "min": 75,
   "ust": 75,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
   "ilan": 1,
   "ogrenim": "Lisans"
  },
@@ -1135,6 +1153,78 @@
  },
  {
   "yil": "2026",
+  "kurum": "Sakarya Uygulamalı Bilimler Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Sakarya Uygulamalı Bilimler Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kütahya Sağlık Bilimleri Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kütahya Sağlık Bilimleri Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Konya Teknik Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Konya Teknik Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Alanya Alaaddin Keykubat Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Alanya Alaaddin Keykubat Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Zonguldak Bülent Ecevit Üniversitesi",
   "puanTuru": "P93",
   "min": 50,
@@ -1308,24 +1398,6 @@
   "yil": "2026",
   "kurum": "Tarım Bakanlığı",
   "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Alanya Alaaddin Keykubat Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Alanya Alaaddin Keykubat Üniversitesi",
-  "puanTuru": "P94",
   "min": 50,
   "ust": 50,
   "ilan": 1,
