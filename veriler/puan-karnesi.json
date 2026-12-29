@@ -1153,6 +1153,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Muş Alparslan Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Muş Alparslan Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Mersin Üniversitesi",
   "puanTuru": "P93",
   "min": 50,
