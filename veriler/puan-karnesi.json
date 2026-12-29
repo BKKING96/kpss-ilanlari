@@ -118,6 +118,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "Sağlık Bakanlığı",
+  "puanTuru": "P93",
+  "min": 93,
+  "ust": 93,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Tapu ve Kadastro Genel Müdürlüğü",
   "puanTuru": "P3",
   "min": 93,
