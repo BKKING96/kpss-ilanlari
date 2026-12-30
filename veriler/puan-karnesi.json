@@ -847,6 +847,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Anadolu Üniversitesi",
+  "puanTuru": "P93",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Anadolu Üniversitesi",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Bilecik İl Özel İdaresi",
   "puanTuru": "P3",
   "min": 60,
