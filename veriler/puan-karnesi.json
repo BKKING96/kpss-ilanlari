@@ -460,24 +460,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Türk-Alman Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Türk-Alman Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Güvenlik Öğretmen KPSS Merkezi",
   "puanTuru": "P3",
   "min": 70,
@@ -1194,6 +1176,24 @@
   "min": 60,
   "ust": 60,
   "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Türk-Alman Üniversitesi",
+  "puanTuru": "P93",
+  "min": 55,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Türk-Alman Üniversitesi",
+  "puanTuru": "P94",
+  "min": 55,
+  "ust": 70,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
