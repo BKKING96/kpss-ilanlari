@@ -217,24 +217,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Boğaziçi Üniversitesi",
-  "puanTuru": "P93",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Boğaziçi Üniversitesi",
-  "puanTuru": "P94",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Orta Doğu Teknik Üniversitesi",
   "puanTuru": "P93",
   "min": 85,
@@ -403,6 +385,24 @@
   "ust": 70,
   "ilan": 1,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Boğaziçi Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 85,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Boğaziçi Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 85,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
@@ -1266,6 +1266,42 @@
   "min": 50,
   "ust": 50,
   "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Fırat Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Fırat Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ardahan Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ardahan Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
