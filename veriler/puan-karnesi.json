@@ -19,24 +19,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
-  "puanTuru": "P93",
-  "min": 94,
-  "ust": 94,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
-  "puanTuru": "P94",
-  "min": 94,
-  "ust": 94,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Sağlık Bakanlığı",
   "puanTuru": "P94",
   "min": 94,
@@ -403,6 +385,24 @@
   "ust": 85,
   "ilan": 2,
   "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 94,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 94,
+  "ilan": 2,
+  "ogrenim": "Lisans"
  },
  {
   "yil": "2026",
