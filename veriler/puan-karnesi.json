@@ -20,7 +20,7 @@
  {
   "yil": "2026",
   "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
-  "puanTuru": "P94",
+  "puanTuru": "P93",
   "min": 94,
   "ust": 94,
   "ilan": 1,
@@ -29,7 +29,7 @@
  {
   "yil": "2026",
   "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
-  "puanTuru": "P93",
+  "puanTuru": "P94",
   "min": 94,
   "ust": 94,
   "ilan": 1,
@@ -163,6 +163,15 @@
  },
  {
   "yil": "2026",
+  "kurum": "İçişleri Bakanlığı",
+  "puanTuru": "P94",
+  "min": 93,
+  "ust": 93,
+  "ilan": 3,
+  "ogrenim": null
+ },
+ {
+  "yil": "2026",
   "kurum": "Eskişehir Teknik Üniversitesi",
   "puanTuru": "P93",
   "min": 85,
@@ -236,6 +245,15 @@
  {
   "yil": "2026",
   "kurum": "Pazar Belediyesi",
+  "puanTuru": "P3",
+  "min": 80,
+  "ust": 80,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Hazine ve Maliye Bakanlığı",
   "puanTuru": "P3",
   "min": 80,
   "ust": 80,
@@ -379,15 +397,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Hazine ve Maliye Bakanlığı",
-  "puanTuru": "P3",
-  "min": 70,
-  "ust": 80,
-  "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Milli Saraylar İdaresi Başkanlığı",
   "puanTuru": "P3",
   "min": 70,
@@ -417,15 +426,6 @@
   "yil": "2026",
   "kurum": "İş İlanları Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
   "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Strateji ve Bütçe Başkanlığı",
-  "puanTuru": "P3",
   "min": 70,
   "ust": 70,
   "ilan": 1,
@@ -739,24 +739,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Savcılar Kurulu",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Savcılar Kurulu",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Tarih 30 Kasım 2026 Afet ve Acil Durum Yönetimi Başkanlığı",
   "puanTuru": "P3",
   "min": 70,
@@ -788,7 +770,7 @@
   "puanTuru": "P93",
   "min": 65,
   "ust": 65,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -879,6 +861,15 @@
   "min": 60,
   "ust": 60,
   "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Gebze Teknik Üniversitesi",
+  "puanTuru": "P3",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -1013,7 +1004,7 @@
   "puanTuru": "P93",
   "min": 60,
   "ust": 60,
-  "ilan": 4,
+  "ilan": 3,
   "ogrenim": "Lisans"
  },
  {
@@ -1064,7 +1055,7 @@
  {
   "yil": "2026",
   "kurum": "Munzur Üniversitesi",
-  "puanTuru": "P94",
+  "puanTuru": "P93",
   "min": 60,
   "ust": 60,
   "ilan": 1,
@@ -1073,7 +1064,7 @@
  {
   "yil": "2026",
   "kurum": "Munzur Üniversitesi",
-  "puanTuru": "P93",
+  "puanTuru": "P94",
   "min": 60,
   "ust": 60,
   "ilan": 1,
@@ -1103,7 +1094,7 @@
   "puanTuru": "P93",
   "min": 60,
   "ust": 60,
-  "ilan": 2,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -1127,15 +1118,6 @@
  {
   "yil": "2026",
   "kurum": "Selçuk Üniversitesi",
-  "puanTuru": "P94",
-  "min": 60,
-  "ust": 60,
-  "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "İçişleri Bakanlığı",
   "puanTuru": "P94",
   "min": 60,
   "ust": 60,
@@ -1456,5 +1438,14 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Eğitim Bakanlığı",
+  "puanTuru": "P3",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ortaöğretim"
  }
 ]
