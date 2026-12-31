@@ -1,15 +1,6 @@
 [
  {
   "yil": "2026",
-  "kurum": "Kültür ve Turizm Bakanlığı",
-  "puanTuru": "P93",
-  "min": 100,
-  "ust": 100,
-  "ilan": 2,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
   "puanTuru": "P3",
   "min": 94,
@@ -88,15 +79,6 @@
   "ust": 94,
   "ilan": 2,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Bandırma Onyedi Eylül Üniversitesi",
-  "puanTuru": "P94",
-  "min": 94,
-  "ust": 94,
-  "ilan": 1,
-  "ogrenim": "Ortaöğretim"
  },
  {
   "yil": "2026",
@@ -208,6 +190,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Afyon Kocatepe Üniversitesi",
+  "puanTuru": "P93",
+  "min": 80,
+  "ust": 80,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Afyon Kocatepe Üniversitesi",
+  "puanTuru": "P94",
+  "min": 80,
+  "ust": 80,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Pazar Belediyesi",
   "puanTuru": "P3",
   "min": 80,
@@ -277,6 +277,60 @@
   "ust": 75,
   "ilan": 1,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Bitlis Eren Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Bitlis Eren Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Çankırı Karatekin Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Çankırı Karatekin Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Siirt Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 3,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Siirt Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
@@ -1153,15 +1207,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Kültür ve Turizm Bakanlığı",
-  "puanTuru": "P94",
-  "min": 60,
-  "ust": 60,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Jandarma Genel Komutanlığı",
   "puanTuru": "P3",
   "min": 60,
@@ -1279,6 +1324,87 @@
  },
  {
   "yil": "2026",
+  "kurum": "Taşımacılık 222 işçi alımı TCDD Taşımacılık A.Ş. Genel Müdürlüğü",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kilis 7 Aralık Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kilis 7 Aralık Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Manisa Celal Bayar Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Manisa Celal Bayar Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kütahya Dumlupınar Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Kütahya Dumlupınar Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Sinop Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Sinop Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Sakarya Uygulamalı Bilimler Üniversitesi",
   "puanTuru": "P93",
   "min": 50,
@@ -1513,15 +1639,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Siirt Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Ağrı İbrahim Çeçen Üniversitesi",
   "puanTuru": "P93",
   "min": 50,
@@ -1537,15 +1654,6 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Siirt Üniversitesi",
-  "puanTuru": "P94",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
@@ -1614,24 +1722,6 @@
   "yil": "2026",
   "kurum": "Tarım Bakanlığı",
   "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "İnönü Üniversitesi",
-  "puanTuru": "P93",
-  "min": 50,
-  "ust": 50,
-  "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "İnönü Üniversitesi",
-  "puanTuru": "P94",
   "min": 50,
   "ust": 50,
   "ilan": 1,
