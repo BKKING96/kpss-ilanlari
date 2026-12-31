@@ -397,6 +397,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Türk-Alman Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 3,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Türk-Alman Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 3,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
   "puanTuru": "P93",
   "min": 70,
@@ -1396,24 +1414,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Türk-Alman Üniversitesi",
-  "puanTuru": "P93",
-  "min": 55,
-  "ust": 70,
-  "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Türk-Alman Üniversitesi",
-  "puanTuru": "P94",
-  "min": 55,
-  "ust": 70,
-  "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Taşımacılık 222 işçi alımı TCDD Taşımacılık A.Ş. Genel Müdürlüğü",
   "puanTuru": "P93",
   "min": 50,
@@ -1600,6 +1600,78 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Amasya Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Amasya Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Adıyaman Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Adıyaman Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Yozgat Bozok Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Yozgat Bozok Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 2,
+  "ogrenim": "Lisans"
  },
  {
   "yil": "2026",
@@ -1858,8 +1930,8 @@
   "kurum": "Tarım ve Orman Bakanlığı",
   "puanTuru": "P3",
   "min": 50,
-  "ust": 70,
-  "ilan": 2,
+  "ust": 50,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
