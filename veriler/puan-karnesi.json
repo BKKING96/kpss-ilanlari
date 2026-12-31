@@ -334,6 +334,33 @@
  },
  {
   "yil": "2026",
+  "kurum": "Batman Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Batman Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Milli Saraylar İdaresi Başkanlığı",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
   "puanTuru": "P93",
   "min": 70,
@@ -451,38 +478,11 @@
  },
  {
   "yil": "2026",
-  "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Hazine ve Maliye Bakanlığı",
   "puanTuru": "P3",
   "min": 70,
   "ust": 80,
   "ilan": 2,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Milli Saraylar İdaresi Başkanlığı",
-  "puanTuru": "P3",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -928,6 +928,51 @@
  },
  {
   "yil": "2026",
+  "kurum": "Danıştay Başkanlığı",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Ortaöğretim"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
+  "puanTuru": "P3",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
+  "puanTuru": "P93",
+  "min": 60,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Sayfa İş İlanları Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+  "puanTuru": "P3",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Anadolu Üniversitesi",
   "puanTuru": "P93",
   "min": 60,
@@ -1042,15 +1087,6 @@
   "ust": 60,
   "ilan": 1,
   "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Balıkesir Üniversitesi",
-  "puanTuru": "P93",
-  "min": 60,
-  "ust": 60,
-  "ilan": 2,
-  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
@@ -1397,6 +1433,78 @@
  {
   "yil": "2026",
   "kurum": "Sinop Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Balıkesir Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 85,
+  "ilan": 4,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Balıkesir Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 85,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Bursa Uludağ Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Bursa Uludağ Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Erciyes Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Erciyes Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Trakya Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Trakya Üniversitesi",
   "puanTuru": "P94",
   "min": 50,
   "ust": 50,
