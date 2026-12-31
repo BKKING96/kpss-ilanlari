@@ -352,6 +352,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "Boğaziçi Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 85,
+  "ilan": 3,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Boğaziçi Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 85,
+  "ilan": 3,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Milli Saraylar İdaresi Başkanlığı",
   "puanTuru": "P3",
   "min": 70,
@@ -361,61 +379,16 @@
  },
  {
   "yil": "2026",
-  "kurum": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Bilim ve Teknoloji Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 3,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Bilim ve Teknoloji Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 3,
-  "ogrenim": "Lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Abdullah Gül Üniversitesi",
-  "puanTuru": "P93",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Abdullah Gül Üniversitesi",
-  "puanTuru": "P94",
-  "min": 70,
-  "ust": 70,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Ticaret Bakanlığı",
+  "puanTuru": "P3",
+  "min": 70,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Türk İşbirliği ve Koordinasyon Ajansı",
   "puanTuru": "P3",
   "min": 70,
   "ust": 70,
@@ -424,7 +397,16 @@
  },
  {
   "yil": "2026",
-  "kurum": "Ticaret Bakanlığı",
+  "kurum": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
   "puanTuru": "P94",
   "min": 70,
   "ust": 70,
@@ -433,21 +415,48 @@
  },
  {
   "yil": "2026",
-  "kurum": "Boğaziçi Üniversitesi",
+  "kurum": "Bilim ve Teknoloji Üniversitesi",
   "puanTuru": "P93",
   "min": 70,
-  "ust": 85,
-  "ilan": 2,
+  "ust": 70,
+  "ilan": 3,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Bilim ve Teknoloji Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 3,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Abdullah Gül Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
   "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
-  "kurum": "Boğaziçi Üniversitesi",
+  "kurum": "Abdullah Gül Üniversitesi",
   "puanTuru": "P94",
   "min": 70,
-  "ust": 85,
-  "ilan": 2,
+  "ust": 70,
+  "ilan": 1,
   "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Ticaret Bakanlığı",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
  },
  {
   "yil": "2026",
@@ -856,6 +865,24 @@
  },
  {
   "yil": "2026",
+  "kurum": "İstanbul Teknik Üniversitesi",
+  "puanTuru": "P93",
+  "min": 65,
+  "ust": 65,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "İstanbul Teknik Üniversitesi",
+  "puanTuru": "P94",
+  "min": 65,
+  "ust": 65,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
   "kurum": "Gebze Teknik Üniversitesi",
   "puanTuru": "P93",
   "min": 65,
@@ -965,6 +992,33 @@
  {
   "yil": "2026",
   "kurum": "Sayfa İş İlanları Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+  "puanTuru": "P3",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "İzmir Demokrasi Üniversitesi",
+  "puanTuru": "P3",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "İzmir Demokrasi Üniversitesi",
+  "puanTuru": "P94",
+  "min": 60,
+  "ust": 60,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü",
   "puanTuru": "P3",
   "min": 60,
   "ust": 60,
@@ -1510,6 +1564,42 @@
   "ust": 50,
   "ilan": 1,
   "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "İnönü Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 60,
+  "ilan": 3,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "İnönü Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 60,
+  "ilan": 3,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Atatürk Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Atatürk Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Ön lisans"
  },
  {
   "yil": "2026",
