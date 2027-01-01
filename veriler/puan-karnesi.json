@@ -154,24 +154,6 @@
  },
  {
   "yil": "2026",
-  "kurum": "Recep Tayyip Erdoğan Üniversitesi",
-  "puanTuru": "P93",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
-  "kurum": "Recep Tayyip Erdoğan Üniversitesi",
-  "puanTuru": "P94",
-  "min": 85,
-  "ust": 85,
-  "ilan": 1,
-  "ogrenim": "Ön lisans"
- },
- {
-  "yil": "2026",
   "kurum": "Orta Doğu Teknik Üniversitesi",
   "puanTuru": "P93",
   "min": 85,
@@ -411,6 +393,60 @@
   "min": 70,
   "ust": 70,
   "ilan": 3,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Erzincan Binali Yıldırım Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Erzincan Binali Yıldırım Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Recep Tayyip Erdoğan Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 85,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Recep Tayyip Erdoğan Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 85,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
@@ -879,6 +915,24 @@
   "min": 70,
   "ust": 70,
   "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2027",
+  "kurum": "İzmir Demokrasi Üniversitesi",
+  "puanTuru": "P93",
+  "min": 65,
+  "ust": 70,
+  "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2027",
+  "kurum": "İzmir Demokrasi Üniversitesi",
+  "puanTuru": "P94",
+  "min": 65,
+  "ust": 70,
+  "ilan": 2,
   "ogrenim": "Lisans"
  },
  {
@@ -1444,8 +1498,8 @@
   "kurum": "Manisa Celal Bayar Üniversitesi",
   "puanTuru": "P93",
   "min": 50,
-  "ust": 50,
-  "ilan": 1,
+  "ust": 70,
+  "ilan": 2,
   "ogrenim": "Ön lisans"
  },
  {
@@ -1453,8 +1507,8 @@
   "kurum": "Manisa Celal Bayar Üniversitesi",
   "puanTuru": "P94",
   "min": 50,
-  "ust": 50,
-  "ilan": 1,
+  "ust": 70,
+  "ilan": 2,
   "ogrenim": "Ön lisans"
  },
  {
@@ -1671,6 +1725,24 @@
   "min": 50,
   "ust": 50,
   "ilan": 2,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Aksaray Üniversitesi",
+  "puanTuru": "P93",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2026",
+  "kurum": "Aksaray Üniversitesi",
+  "puanTuru": "P94",
+  "min": 50,
+  "ust": 50,
+  "ilan": 1,
   "ogrenim": "Lisans"
  },
  {
