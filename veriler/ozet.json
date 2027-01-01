@@ -1,17 +1,17 @@
 {
- "guncelleme": "2027-01-01T10:30:07.503Z",
- "guncellemeYazi": "01.01.2027 13:30:07",
- "toplam": 1899,
- "acik": 789,
- "ortaogretim": 310,
- "onlisans": 392,
- "kadro": 207228,
- "kpssli": 423,
+ "guncelleme": "2027-01-01T18:28:10.763Z",
+ "guncellemeYazi": "01.01.2027 21:28:10",
+ "toplam": 1905,
+ "acik": 795,
+ "ortaogretim": 313,
+ "onlisans": 395,
+ "kadro": 213316,
+ "kpssli": 429,
  "kpssDisi": 1476,
  "turSayilari": {
-  "P3": 164,
-  "P93": 292,
-  "P94": 257
+  "P3": 167,
+  "P93": 295,
+  "P94": 260
  },
  "kaynak": "memurlar.net · kamuilan.sbb.gov.tr · yerelyonetimler.csb.gov.tr"
 }

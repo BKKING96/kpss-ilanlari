@@ -225,6 +225,15 @@
   "ogrenim": "Lisans"
  },
  {
+  "yil": "2027",
+  "kurum": "Sayfa İş İlanları Türk İşbirliği ve Koordinasyon Ajansı",
+  "puanTuru": "P3",
+  "min": 75,
+  "ust": 75,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
   "yil": "2026",
   "kurum": "Akseki Belediye Başkanlığı",
   "puanTuru": "P3",
@@ -257,6 +266,24 @@
   "puanTuru": "P3",
   "min": 75,
   "ust": 75,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2027",
+  "kurum": "İnönü Üniversitesi",
+  "puanTuru": "P93",
+  "min": 70,
+  "ust": 70,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2027",
+  "kurum": "İnönü Üniversitesi",
+  "puanTuru": "P94",
+  "min": 70,
+  "ust": 70,
   "ilan": 1,
   "ogrenim": "Lisans"
  },
@@ -1022,6 +1049,15 @@
   "puanTuru": "P3",
   "min": 65,
   "ust": 65,
+  "ilan": 1,
+  "ogrenim": "Lisans"
+ },
+ {
+  "yil": "2027",
+  "kurum": "Bursa Yenişehir Belediyesi",
+  "puanTuru": "P3",
+  "min": 60,
+  "ust": 60,
   "ilan": 1,
   "ogrenim": "Lisans"
  },
